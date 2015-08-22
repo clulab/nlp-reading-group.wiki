@@ -15,7 +15,7 @@
 |11|Nick Kloehn| [Unsupervised Learning of the Morphology of a Natural Language](http://www.mitpressjournals.org/doi/pdfplus/10.1162/089120101750300490)      | 11/6/2015 |
 |12|Peter Jansen| [Computational Grounded Cognition: a new alliance between grounded cognition and computational modelling](http://journal.frontiersin.org/article/10.3389/fpsyg.2012.00612/full) | 11/13/2015|
 |13| Becky Sharp & Marco A. Valenzuela-Escarcega | [Natural Language Processing (Almost) from Scratch](http://arxiv.org/pdf/1103.0398.pdf) | 12/4/2015 |
-|14 |Mihai Surdeanu| [Learning the Structure of Biomedical Relation Extractions](???)      | 12/11/2015 |
+|14 |Mihai Surdeanu| [Learning the Structure of Biomedical Relation Extractions](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004216)      | 12/11/2015 |
 |15| Marco A. Valenzuela-Escarcega| [Relation extraction with matrix factorization and universal schemas](http://www.anthology.aclweb.org/N/N13/N13-1008.pdf)| 12/18/2015 |
 
 ## [Meeting calendar](https://www.google.com/calendar/embed?src=q6e50cd5pno0djt9p2cl57pd4o%40group.calendar.google.com&ctz=America/Phoenix)
