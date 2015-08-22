@@ -17,3 +17,13 @@
 |13| Becky Sharp & Marco A. Valenzuela-Escarcega | [Natural Language Processing (Almost) from Scratch](http://arxiv.org/pdf/1103.0398.pdf) | 12/4/2015 |
 |14 |Mihai Surdeanu| [Learning the Structure of Biomedical Relation Extractions](???)      | 12/11/2015 |
 |15| Marco A. Valenzuela-Escarcega| [Relation extraction with matrix factorization and universal schemas](http://www.anthology.aclweb.org/N/N13/N13-1008.pdf)| 12/18/2015 |
+
+
+
+# Supplementary Readings
+
+_Below is a list of any important related papers that the presenter has asked to be made available to the reading group._
+
+|Order |     Presenter        | Supplementary Paper(s)  | Date  |
+|-------------:|:-------------|:-------------| -----:|
+|1 | Michael Capizzi| [Linguistic Regularities in Continuous Space Word Representations](http://msr-waypoint.com/en-us/um/people/gzweig/Pubs/NAACL2013Regularities.pdf)      | 8/28/2015 |
