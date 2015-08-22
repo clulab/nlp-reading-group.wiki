@@ -18,7 +18,8 @@
 |14 |Mihai Surdeanu| [Learning the Structure of Biomedical Relation Extractions](???)      | 12/11/2015 |
 |15| Marco A. Valenzuela-Escarcega| [Relation extraction with matrix factorization and universal schemas](http://www.anthology.aclweb.org/N/N13/N13-1008.pdf)| 12/18/2015 |
 
-
+## [Meeting calendar](https://www.google.com/calendar/embed?src=q6e50cd5pno0djt9p2cl57pd4o%40group.calendar.google.com&ctz=America/Phoenix)
+_A Google calendar with this semester's meetings._
 
 # Supplementary Readings
 
