@@ -5,7 +5,7 @@
 |1 | Michael Capizzi| [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf)      | 8/28/2015 |
 |2 | Marco A. Valenzuela-Escarcega | [Improving distributional similarity with lessons learned from word embeddings](https://tacl2013.cs.columbia.edu/ojs/index.php/tacl/article/viewFile/570/124) | 9/4/2015 |
 |3| Mihai Surdeanu | [Low-Dimensional Embeddings of Logic](http://www.aclweb.org/anthology/W/W14/W14-2409.pdf)|  9/11/2015 |
-|4| Clayton Morrison | Tutorial on Markov Logic Networks (materials TBA) | 9/18/2015|
+|4| Clayton Morrison | Tutorial on Markov Logic Networks ([based on this paper](http://homes.cs.washington.edu/~pedrod/papers/mlj05.pdf)) | 9/18/2015|
 |5 | Becky Sharp | [Markov Logic Networks for Natural Language Question Answering](http://arxiv.org/pdf/1507.03045v1.pdf) | 9/25/2015|
 |6 |Vivian Huangfu| [Distant Supervision for Cancer Pathway Extraction From Text](http://research.microsoft.com/en-us/um/people/hoifung/papers/psb15.pdf)      | 10/2/2015 |
 |7| David Sidi| [Privee: An Architecture for Automatically Analyzing Web Privacy Policies](http://www.sebastianzimmeck.de/zimmeckAndBellovin2014Privee.pdf) | 10/9/2015 |
