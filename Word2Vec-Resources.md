@@ -1,9 +1,10 @@
 #Word2Vec Resources
-| Resource Description | Link |
-|---|---|
-| original implementation in C++, downloadable vectors, downloadable training data | https://code.google.com/p/word2vec/ |
-| implementation in Python - gensim | https://radimrehurek.com/gensim/models/word2vec.html |
-| Python implementation – tutorial and web app for tests done in paper | http://radimrehurek.com/2014/02/word2vec-tutorial/ |
-| implementation in Apache Spark | http://spark.apache.org/docs/latest/mllib-feature-extraction.html#word2vec |
-| implementation in Java - deeplearning| http://deeplearning4j.org/word2vec.html |
-| implementation in Java - medallia | https://github.com/medallia/Word2VecJava |
+| Resource Description | Type |  Link |
+|---|---|---|
+| original implementation (C++), trained vectors, training data, etc | source code | https://code.google.com/p/word2vec/ |
+Linguistic Regularities in Continuous Space Word Representations| paper| http://msr-waypoint.com/en-us/um/people/gzweig/Pubs/NAACL2013Regularities.pdf |
+| `gensim` | Python library| https://radimrehurek.com/gensim/models/word2vec.html |
+| tutorial and web app for tests done in paper | example | http://radimrehurek.com/2014/02/word2vec-tutorial/ |
+| `Apache Spark` | library | http://spark.apache.org/docs/latest/mllib-feature-extraction.html#word2vec |
+| `deeplearning4j` | Java library | http://deeplearning4j.org/word2vec.html |
+| `medallia` | Java library | https://github.com/medallia/Word2VecJava |
