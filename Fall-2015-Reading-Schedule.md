@@ -21,10 +21,10 @@
 ## [Meeting calendar](https://www.google.com/calendar/embed?src=q6e50cd5pno0djt9p2cl57pd4o%40group.calendar.google.com&ctz=America/Phoenix)
 _A Google calendar with this semester's meetings._
 
-# Supplementary Readings
+# Supplementary Materials
 
-_Below is a list of any important related papers that the presenter has asked to be made available to the reading group._
+_Below is a list of any important related resources that the presenter has ask to be made available to the reading group._
 
-|Order |     Presenter        | Supplementary Paper(s)  | Date  |
+|Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
-|1 | Michael Capizzi| [Linguistic Regularities in Continuous Space Word Representations](http://msr-waypoint.com/en-us/um/people/gzweig/Pubs/NAACL2013Regularities.pdf)      | 8/28/2015 |
+|1 | Michael Capizzi| [Word2Vec](https://github.com/clulab/nlp-reading-group/wiki/Word2Vec-Resources)      | 8/28/2015 |
