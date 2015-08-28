@@ -1,6 +1,7 @@
 #Word2Vec Resources
 | Resource Description | Type |  Link |
 |---|---|---|
+| description of CBOW and skip-gram implementation | lecture notes | http://cs224d.stanford.edu/lecture_notes/LectureNotes1.pdf |
 | original implementation (C++), trained vectors, training data, etc | source code | https://code.google.com/p/word2vec/ |
 Linguistic Regularities in Continuous Space Word Representations| paper| http://msr-waypoint.com/en-us/um/people/gzweig/Pubs/NAACL2013Regularities.pdf |
 | `gensim` | Python library| https://radimrehurek.com/gensim/models/word2vec.html |
