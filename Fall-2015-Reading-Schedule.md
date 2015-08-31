@@ -1,22 +1,22 @@
 # Reading Schedule for Fall 2015
 
-|Order |     Presenter        | Paper           | Date  |
-|-------------:|:-------------|:-------------| -----:|
-|1 | Michael Capizzi| [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf)      | 8/28/2015 |
-|2 | Marco A. Valenzuela-Escarcega | [Improving distributional similarity with lessons learned from word embeddings](https://tacl2013.cs.columbia.edu/ojs/index.php/tacl/article/viewFile/570/124) | 9/4/2015 |
-|3| Mihai Surdeanu | [Low-Dimensional Embeddings of Logic](http://www.aclweb.org/anthology/W/W14/W14-2409.pdf)|  9/11/2015 |
-|4| Clayton Morrison | Tutorial on Markov Logic Networks ([based on this paper](http://homes.cs.washington.edu/~pedrod/papers/mlj05.pdf)) | 9/18/2015|
-|5 | Becky Sharp | [Markov Logic Networks for Natural Language Question Answering](http://arxiv.org/pdf/1507.03045v1.pdf) | 9/25/2015|
-|6 |Vivian Huangfu| [Distant Supervision for Cancer Pathway Extraction From Text](http://research.microsoft.com/en-us/um/people/hoifung/papers/psb15.pdf)      | 10/2/2015 |
-|7| David Sidi| [Privee: An Architecture for Automatically Analyzing Web Privacy Policies](http://www.sebastianzimmeck.de/zimmeckAndBellovin2014Privee.pdf) | 10/9/2015 |
-|8 | Enrique Noriega | [A Neural Probabilistic Language Model](http://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf) | 10/16/2015 |
-|9 | Gus Hahn-Powell | [Template-Based Information Extraction without the Templates](http://www.usna.edu/Users/cs/nchamber/pubs/acl2011-chambers-templates.pdf)| 10/23/2015 |
-|10 | Jorge Muriel | [Frequency of stress patterns in English: A computational analysis](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.410.5320&rep=rep1&type=pdf) | 10/30/2015 |
-|11|Nick Kloehn| [Unsupervised Learning of the Morphology of a Natural Language](http://www.mitpressjournals.org/doi/pdfplus/10.1162/089120101750300490)      | 11/6/2015 |
-|12|Peter Jansen| [Computational Grounded Cognition: a new alliance between grounded cognition and computational modelling](http://journal.frontiersin.org/article/10.3389/fpsyg.2012.00612/full) | 11/13/2015|
-|13| Becky Sharp & Marco A. Valenzuela-Escarcega | [Natural Language Processing (Almost) from Scratch](http://arxiv.org/pdf/1103.0398.pdf) | 11/20/2015 |
-|14 |Mihai Surdeanu| [Learning the Structure of Biomedical Relation Extractions](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004216)      | 12/4/2015 |
-|15| Marco A. Valenzuela-Escarcega| [Relation extraction with matrix factorization and universal schemas](http://www.anthology.aclweb.org/N/N13/N13-1008.pdf)| 12/11/2015 |
+|Order |     Presenter        | Paper           | Date  | Location |
+|-------------:|:-------------|:-------------| -----:| ---:|
+|1 | Michael Capizzi| [Efficient Estimation of Word Representations in Vector Space](http://arxiv.org/pdf/1301.3781.pdf)      | 8/28/2015 | GS 906 |
+|2 | Marco A. Valenzuela-Escarcega | [Improving distributional similarity with lessons learned from word embeddings](https://tacl2013.cs.columbia.edu/ojs/index.php/tacl/article/viewFile/570/124) | 9/4/2015 | GS 906 |
+|3| Mihai Surdeanu | [Low-Dimensional Embeddings of Logic](http://www.aclweb.org/anthology/W/W14/W14-2409.pdf)|  9/11/2015 | **GS 942** |
+|4| Clayton Morrison | Tutorial on Markov Logic Networks ([based on this paper](http://homes.cs.washington.edu/~pedrod/papers/mlj05.pdf)) | 9/18/2015| GS 906 |
+|5 | Becky Sharp | [Markov Logic Networks for Natural Language Question Answering](http://arxiv.org/pdf/1507.03045v1.pdf) | 9/25/2015| **GS 942** |
+|6 |Vivian Huangfu| [Distant Supervision for Cancer Pathway Extraction From Text](http://research.microsoft.com/en-us/um/people/hoifung/papers/psb15.pdf)      | 10/2/2015 | GS 906 |
+|7| David Sidi| [Privee: An Architecture for Automatically Analyzing Web Privacy Policies](http://www.sebastianzimmeck.de/zimmeckAndBellovin2014Privee.pdf) | 10/9/2015 | GS 906 |
+|8 | Enrique Noriega | [A Neural Probabilistic Language Model](http://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf) | 10/16/2015 | GS 906 |
+|9 | Gus Hahn-Powell | [Template-Based Information Extraction without the Templates](http://www.usna.edu/Users/cs/nchamber/pubs/acl2011-chambers-templates.pdf)| 10/23/2015 | GS 906 |
+|10 | Jorge Muriel | [Frequency of stress patterns in English: A computational analysis](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.410.5320&rep=rep1&type=pdf) | 10/30/2015 | GS 906 |
+|11|Nick Kloehn| [Unsupervised Learning of the Morphology of a Natural Language](http://www.mitpressjournals.org/doi/pdfplus/10.1162/089120101750300490) | 11/6/2015 | GS 906 |
+|12|Peter Jansen| [Computational Grounded Cognition: a new alliance between grounded cognition and computational modelling](http://journal.frontiersin.org/article/10.3389/fpsyg.2012.00612/full) | 11/13/2015| GS 906 |
+|13| Becky Sharp & Marco A. Valenzuela-Escarcega | [Natural Language Processing (Almost) from Scratch](http://arxiv.org/pdf/1103.0398.pdf) | 11/20/2015 | GS 906 |
+|14 |Mihai Surdeanu| [Learning the Structure of Biomedical Relation Extractions](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004216)  | 12/4/2015 | GS 906 |
+|15| Marco A. Valenzuela-Escarcega| [Relation extraction with matrix factorization and universal schemas](http://www.anthology.aclweb.org/N/N13/N13-1008.pdf)| 12/11/2015 | GS 906 |
 
 ## [Meeting calendar](https://www.google.com/calendar/embed?src=q6e50cd5pno0djt9p2cl57pd4o%40group.calendar.google.com&ctz=America/Phoenix)
 _A Google calendar with this semester's meetings._
