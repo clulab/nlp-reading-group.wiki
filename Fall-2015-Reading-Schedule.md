@@ -28,3 +28,4 @@ _Below is a list of any important related resources that the presenter has ask t
 |Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
 |1 | Michael Capizzi| [Word2Vec](https://github.com/clulab/nlp-reading-group/wiki/Word2Vec-Resources)      | 8/28/2015 |
+|3 | Mihai Surdeanu| [Relation Extraction with Matrix Factorization and Universal Schemas](http://www.riedelcastro.org//publications/papers/riedel13relation.pdf) <br><br> [Towards a Formal Distributional Semantics: Simulating Logical Calculi with Tensors](http://www.aclweb.org/anthology/S13-1001)  | 9/11/2015 |
