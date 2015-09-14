@@ -7,7 +7,7 @@
 |3| Mihai Surdeanu | [Low-Dimensional Embeddings of Logic](http://www.aclweb.org/anthology/W/W14/W14-2409.pdf)|  9/11/2015 | **GS 942** |
 |4| Clayton Morrison | Tutorial on Markov Logic Networks ([based on this paper](http://homes.cs.washington.edu/~pedrod/papers/mlj05.pdf)) | 9/18/2015| GS 906 |
 |5 | Becky Sharp | [Markov Logic Networks for Natural Language Question Answering](http://arxiv.org/pdf/1507.03045v1.pdf) | 9/25/2015| **GS 942** |
-|6 |Vivian Huangfu| [Distant Supervision for Cancer Pathway Extraction From Text](http://research.microsoft.com/en-us/um/people/hoifung/papers/psb15.pdf)      | 10/2/2015 | GS 906 |
+|6 | Gus Hahn-Powell | [Distant Supervision for Cancer Pathway Extraction From Text](http://research.microsoft.com/en-us/um/people/hoifung/papers/psb15.pdf)      | 10/2/2015 | GS 906 |
 |7| David Sidi| [Privee: An Architecture for Automatically Analyzing Web Privacy Policies](http://www.sebastianzimmeck.de/zimmeckAndBellovin2014Privee.pdf) | 10/9/2015 | GS 906 |
 |8 | Enrique Noriega | [A Neural Probabilistic Language Model](http://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf) | 10/16/2015 | GS 906 |
 |9 | Gus Hahn-Powell | [Template-Based Information Extraction without the Templates](http://www.usna.edu/Users/cs/nchamber/pubs/acl2011-chambers-templates.pdf)| 10/23/2015 | GS 906 |
