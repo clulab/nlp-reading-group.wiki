@@ -11,7 +11,7 @@
 |7| David Sidi| [Privee: An Architecture for Automatically Analyzing Web Privacy Policies](http://www.sebastianzimmeck.de/zimmeckAndBellovin2014Privee.pdf) | 10/9/2015 | GS 906 |
 |8 | Enrique Noriega | [A Neural Probabilistic Language Model](http://www.jmlr.org/papers/volume3/bengio03a/bengio03a.pdf) | 10/16/2015 | GS 906 |
 |9 | Gus Hahn-Powell | [Template-Based Information Extraction without the Templates](http://www.usna.edu/Users/cs/nchamber/pubs/acl2011-chambers-templates.pdf)| 10/23/2015 | GS 906 |
-|10 | Jorge Muriel | [Frequency of stress patterns in English: A computational analysis](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.410.5320&rep=rep1&type=pdf) | 10/30/2015 | GS 906 |
+|10 | Josh Meyer | [Retrofitting word vectors to semantic lexicons](http://www.cs.cmu.edu/~mfaruqui/papers/naacl15-retrofitting.pdf) | 10/30/2015 | GS 906 |
 |11|Nick Kloehn| [Unsupervised Learning of the Morphology of a Natural Language](http://www.mitpressjournals.org/doi/pdfplus/10.1162/089120101750300490) | 11/6/2015 | GS 906 |
 |12|Peter Jansen| [Computational Grounded Cognition: a new alliance between grounded cognition and computational modelling](http://journal.frontiersin.org/article/10.3389/fpsyg.2012.00612/full) | 11/13/2015| GS 906 |
 |13| Becky Sharp & Marco A. Valenzuela-Escarcega | [Natural Language Processing (Almost) from Scratch](http://arxiv.org/pdf/1103.0398.pdf) | 11/20/2015 | GS 906 |
