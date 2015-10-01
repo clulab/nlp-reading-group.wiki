@@ -29,5 +29,5 @@ _Below is a list of any important related resources that the presenter has ask t
 |-------------:|:-------------|:-------------| -----:|
 |1 | Michael Capizzi| [Word2Vec](https://github.com/clulab/nlp-reading-group/wiki/Word2Vec-Resources)      | 8/28/2015 |
 |3 | Mihai Surdeanu| [Relation Extraction with Matrix Factorization and Universal Schemas](http://www.riedelcastro.org//publications/papers/riedel13relation.pdf) <br><br> [Towards a Formal Distributional Semantics: Simulating Logical Calculi with Tensors](http://www.aclweb.org/anthology/S13-1001)  | 9/11/2015 |
-|4 | Clayton Morrison | [Presentation slides for MLN tutorial](https://github.com/clulab/nlp-reading-group/blob/master/fall-2015-resources/mln-summary-20150918.ppt) |
-|5 | Becky Sharp | [Presentation slides for QA applications of MLNs](https://github.com/clulab/nlp-reading-group/blob/master/fall-2015-resources/Markov%20Logic%20Networks%20for%20Natural%20Language%20Question%20Answering.pdf) |
+|4 | Clayton Morrison | [Presentation slides for MLN tutorial](https://github.com/clulab/nlp-reading-group/blob/master/fall-2015-resources/mln-summary-20150918.ppt) | 9/18/2015 |
+|5 | Becky Sharp | [Presentation slides for QA applications of MLNs](https://github.com/clulab/nlp-reading-group/blob/master/fall-2015-resources/Markov%20Logic%20Networks%20for%20Natural%20Language%20Question%20Answering.pdf) | 9/25/2015 |
