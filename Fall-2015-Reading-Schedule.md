@@ -32,3 +32,4 @@ _Below is a list of any important related resources that the presenter has ask t
 |4 | Clayton Morrison | [Presentation slides for MLN tutorial](https://github.com/clulab/nlp-reading-group/blob/master/fall-2015-resources/mln-summary-20150918.ppt) | 9/18/2015 |
 |5 | Becky Sharp | [Presentation slides for QA applications of MLNs](https://github.com/clulab/nlp-reading-group/blob/master/fall-2015-resources/Markov%20Logic%20Networks%20for%20Natural%20Language%20Question%20Answering.pdf) | 9/25/2015 |
 |6 | Gus Hahn-Powell | [Presentation slides](https://github.com/clulab/nlp-reading-group/blob/master/fall-2015-resources/poon-paper.pdf) <br><br> [Knowledge-Based Weak Supervision for Information Extraction of Overlapping Relations](https://homes.cs.washington.edu/~clzhang/paper/acl2011.pdf) | 10/02/2015 |
+|14 | Mihai Surdeanu | [Information-Theoretic Co-clustering](http://www.cs.utexas.edu/users/inderjit/public_papers/kdd_cocluster.pdf) | 12/04/2015 |
