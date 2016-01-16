@@ -12,10 +12,11 @@
 |8 | John Ivens| [The Goldilocks Principle: Reading Children's Books with Explicit Memory Representations](http://arxiv.org/pdf/1511.02301v3.pdf) | 3/11/2016 | GS 906 |
 |9 | ---- | [Spring Break!](https://en.wikipedia.org/wiki/Tahiti) | 3/18/2016| --- |
 |10 | Marco A. Valenzuela-Escarcega | [Show and Tell: A Neural Image Caption Generator](http://arxiv.org/pdf/1411.4555v2.pdf)| 3/25/2016 | GS 906 |
-|11|Clay Morrison| [Basic Reasoning with Tensor Product Representations](http://arxiv.org/abs/1601.02745) | 4/1/2016| GS 906 |
-|12| Peter Jansen | [Addressing a Question Answering Challenge by Combining Statistical Methods with Inductive Rule Learning and Reasoning](http://www.public.asu.edu/~cbaral/papers/aaai2016-sub.pdf) | 4/8/2016 | GS 906 |
-|13| Zechy Wong| [Solving Geometry Problems: Combining Text and Diagram Interpretation](http://geometry.allenai.org/assets/emnlp2015.pdf) | 4/15/2016| GS 906 |
-|14 |Gus Hahn-Powell| [sense2vec - A Fast and Accurate Method for Word Sense Disambiguation In Neural Word Embeddings](http://arxiv.org/pdf/1511.06388v1.pdf)  | 4/22/2016 | GS 906 |
+|11|Robert Henderson| [Language to Logical Form with Neural Attention](http://arxiv.org/pdf/1601.01280v1.pdf) | 4/1/2016| GS 906 |
+|11|Clay Morrison| [Basic Reasoning with Tensor Product Representations](http://arxiv.org/abs/1601.02745) | 4/8/2016| GS 906 |
+|12| Peter Jansen | [Addressing a Question Answering Challenge by Combining Statistical Methods with Inductive Rule Learning and Reasoning](http://www.public.asu.edu/~cbaral/papers/aaai2016-sub.pdf) | 4/15/2016 | GS 906 |
+|13| Zechy Wong| [Solving Geometry Problems: Combining Text and Diagram Interpretation](http://geometry.allenai.org/assets/emnlp2015.pdf) | 4/22/2016| GS 906 |
+|14 |Gus Hahn-Powell| [sense2vec - A Fast and Accurate Method for Word Sense Disambiguation In Neural Word Embeddings](http://arxiv.org/pdf/1511.06388v1.pdf)  | 4/29/2016 | GS 906 |
 
 # Supplementary Materials
 
