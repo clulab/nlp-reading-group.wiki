@@ -1,4 +1,4 @@
-# Reading Schedule for Fall 2015
+# Reading Schedule for Spring 2016
 
 |Order |     Presenter        | Paper           | Date  | Location |
 |-------------:|:-------------|:-------------| -----:| ---:|
