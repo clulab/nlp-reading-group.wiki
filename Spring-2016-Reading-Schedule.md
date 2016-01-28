@@ -20,7 +20,7 @@
 
 # Supplementary Materials
 
-_Below is a list of any important related resources that the presenter has ask to be made available to the reading group._
+_Below is a list of any important related resources that the presenter has asked to be made available to the reading group._
 
 |Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
