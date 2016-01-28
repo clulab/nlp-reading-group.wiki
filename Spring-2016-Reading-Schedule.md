@@ -24,3 +24,4 @@ _Below is a list of any important related resources that the presenter has ask t
 
 |Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
+|2 | Mihai Surdeanu| [Induction of Decision Trees](http://hunch.net/~coms-4771/quinlan.pdf)  <br><br> [Extracting Rules from Artificial Neural Networks with Distributed Representations](http://papers.nips.cc/paper/924-extracting-rules-from-artificial-neural-networks-with-distributed-representations.pdf) | 1/29/2016 |
