@@ -5,8 +5,8 @@
 |1 | Nick Kloehn| [Unsupervised Morphology Induction Using Word Embeddings](http://www.aclweb.org/anthology/N15-1186.pdf)      | 1/22/2016 | GS 906 |
 |2 | Mihai Surdeanu| [Extracting Tree-Structured Representations of Trained Networks](https://papers.nips.cc/paper/1152-extracting-tree-structured-representations-of-trained-networks.pdf)   | 1/29/2016 |GS 906 |
 |3 | Dane Bell | [Deep Neural Decision Forests](http://www.cv-foundation.org/openaccess/content_iccv_2015/papers/Kontschieder_Deep_Neural_Decision_ICCV_2015_paper.pdf) | 2/5/2016 |GS 906 |
-|4 | Enrique Noriega | [Improving Topic Models with Latent Feature Word Representations](https://tacl2013.cs.columbia.edu/ojs/index.php/tacl/article/view/582/158) | 2/12/2016 |GS 906 |
-|5 | Becky Sharp | [A Transition-based Algorithm for AMR Parsing](http://www.cs.brandeis.edu/~xuen/publications/wang-2015-naacl.pdf) | 2/19/2016 |GS 906 |
+|4 | Becky Sharp | [A Transition-based Algorithm for AMR Parsing](http://www.cs.brandeis.edu/~xuen/publications/wang-2015-naacl.pdf) | 2/12/2016 |GS 906 |
+|5 | Enrique Noriega | [Improving Topic Models with Latent Feature Word Representations](https://tacl2013.cs.columbia.edu/ojs/index.php/tacl/article/view/582/158) | 2/19/2016 |GS 906 |
 |6 | Michael Capizzi | [Natural Language Understanding with Distributed Representation](http://arxiv.org/abs/1511.07916) <br><br> [LTSM: A Search Space Odyssey](http://arxiv.org/pdf/1503.04069v1.pdf) <br><br> [LSTM blog -- Understanding LSTM Networks](http://colah.github.io/posts/2015-08-Understanding-LSTMs/) | 2/26/2016 |GS 906 |
 |7| Josh Meyer| [Sequence to Sequence Learning with Neural Networks](http://arxiv.org/pdf/1409.3215v3.pdf) | 3/4/2016 | GS 906 |
 |8 | John Ivens| [The Goldilocks Principle: Reading Children's Books with Explicit Memory Representations](http://arxiv.org/pdf/1511.02301v3.pdf) | 3/11/2016 | GS 906 |
