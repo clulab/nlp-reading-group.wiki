@@ -26,4 +26,4 @@ _Below is a list of any important related resources that the presenter has asked
 |-------------:|:-------------|:-------------| -----:|
 |2 | Mihai Surdeanu| [Induction of Decision Trees](http://hunch.net/~coms-4771/quinlan.pdf)  <br><br> [Extracting Rules from Artificial Neural Networks with Distributed Representations](http://papers.nips.cc/paper/924-extracting-rules-from-artificial-neural-networks-with-distributed-representations.pdf) | 1/29/2016 |
 |3 | Dane Bell| [Deep Neural Decision Forests Supplementary Material](http://research.microsoft.com/pubs/255952/ICCV15_DeepNDF_suppl.pdf) | 2/5/2016 |
-|6 | Michael Capizzi| [LSTM Presentation Slides (intro, etc.)](https://docs.google.com/presentation/d/1fLAkF_R-i1-y9iD92hu13PQE8iddWdqGg17vN9-eFPw) | 2/5/2016 |
+|6 | Michael Capizzi| [LSTM Presentation Slides (intro, etc.)](https://docs.google.com/presentation/d/1fLAkF_R-i1-y9iD92hu13PQE8iddWdqGg17vN9-eFPw) | 2/26/2016 |
