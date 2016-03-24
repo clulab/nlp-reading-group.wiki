@@ -1,4 +1,4 @@
-### Candidates
+# Candidates
 
 ## Word Sense Disambiguation with Neural Language Models
 http://arxiv.org/pdf/1603.07012.pdf
