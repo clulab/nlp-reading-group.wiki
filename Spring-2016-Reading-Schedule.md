@@ -14,7 +14,7 @@
 |10 | Marco A. Valenzuela-Escarcega | [Show and Tell: A Neural Image Caption Generator](http://arxiv.org/pdf/1411.4555v2.pdf)| 3/25/2016 | GS 906 |
 |11|Robert Henderson| [Language to Logical Form with Neural Attention](http://arxiv.org/pdf/1601.01280v1.pdf) | 4/1/2016| GS 906 |
 |12|Clay Morrison| [UPDATED: Representing Text for Joint Embedding of Text and Knowledge Bases](http://research.microsoft.com/en-us/um/people/hoifung/papers/emnlp15.pdf) | 4/8/2016| GS 906 |
-|13| Peter Jansen | [Addressing a Question Answering Challenge by Combining Statistical Methods with Inductive Rule Learning and Reasoning](http://www.public.asu.edu/~cbaral/papers/aaai2016-sub.pdf) | 4/15/2016 | GS 906 |
+|13| UPDATED: Heather Lent | [Addressing a Question Answering Challenge by Combining Statistical Methods with Inductive Rule Learning and Reasoning](http://www.public.asu.edu/~cbaral/papers/aaai2016-sub.pdf) | 4/15/2016 | GS 906 |
 |14| Zechy Wong| [Solving Geometry Problems: Combining Text and Diagram Interpretation](http://geometry.allenai.org/assets/emnlp2015.pdf) | 4/22/2016| GS 906 |
 |15 |Gus Hahn-Powell| [sense2vec - A Fast and Accurate Method for Word Sense Disambiguation In Neural Word Embeddings](http://arxiv.org/pdf/1511.06388v1.pdf)  | 4/29/2016 | GS 906 |
 
