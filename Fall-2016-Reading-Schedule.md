@@ -22,4 +22,5 @@ _Below is a list of any important related resources that the presenter has asked
 
 |Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
+| 10 | Heather Lent | [Supplementary Notes](http://aclweb.org/anthology/attachments/P/P14/P14-1093.Notes.pdf) | 11/4/2016 |
 
