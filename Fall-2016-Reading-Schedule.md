@@ -13,8 +13,8 @@
 |  9 | Gus Hahn-Powell | [Improving Hypernymy Detection with an Integrated Path-based and Distributional Method](http://arxiv.org/abs/1603.06076)| 10/28/2016 | GS 906 |
 | 10 | Heather Lent | [Toward Future Scenario Generation: Extracting Event Causality Exploiting Semantic Relation, Context, and Association Features](http://acl2014.org/acl2014/P14-1/pdf/P14-1093.pdf) | 11/4/2016 | GS 906 |
 | 11 | ---- | Memorial Day | 11/11/2016| --- |
-| 12 | Robert Henderson | [Harnessing Deep Neural Networks with Logic Rules](http://arxiv.org/abs/1603.06318) | 11/18/2016 | GS 906 |
-| 13 | Becky Sharp | [Easy Questions First? A Case Study on Curriculum Learning for Question Answering](http://www.cs.cmu.edu/~epxing/papers/2016/Sachan_Xing_ACL16a.pdf) | 12/2/2016 | GS 906 |
+| 12 | Becky Sharp | [Easy Questions First? A Case Study on Curriculum Learning for Question Answering] | 11/18/2016 | GS 906 |
+| 13 | Robert Henderson | [Harnessing Deep Neural Networks with Logic Rules](http://arxiv.org/abs/1603.06318)(http://www.cs.cmu.edu/~epxing/papers/2016/Sachan_Xing_ACL16a.pdf) | 12/2/2016 | GS 906 |
 
 # Supplementary Materials
 
