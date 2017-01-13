@@ -18,3 +18,11 @@
 | 14 | Marco Valenzuela | [Joint Extraction of Events and Entities within a Document Context](http://www.cs.cmu.edu/%7Ebishan/papers/joint_event_naacl16.pdf) | 4/21/2017 | GS 906 |
 | 15 | Ajay __TODO: Full name__ | [Quasi-Recurrent Neural Networks](https://arxiv.org/pdf/1611.01576v2.pdf) | 4/28/2017 | GS 906 |
 | 16 | Nick Klohen | [Implicitly incorporating morphological information into word embeddings](__TODO: Link__) | 5/5/2017 | GS 906 |
+
+# Supplementary Materials
+
+_Below is a list of any important related resources that the presenter has asked to be made available to the reading group._
+
+|Order |     Presenter        | Additional Resources  | Date  |
+|-------------:|:-------------|:-------------| -----:|
+| 8 | Michael Capizzi | [Supplementary Notes](https://www.nervanasys.com/end-end-speech-recognition-neon/) | 11/4/2016 |
