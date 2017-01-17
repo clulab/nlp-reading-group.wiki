@@ -17,7 +17,7 @@
 | 13 | John Blazic | [Neural A* Parsing __TODO: Actual title__ ](__TODO: link__) | 4/14/2017 | GS 906 |
 | 14 | Marco Valenzuela | [Joint Extraction of Events and Entities within a Document Context](http://www.cs.cmu.edu/%7Ebishan/papers/joint_event_naacl16.pdf) | 4/21/2017 | GS 906 |
 | 15 | Ajay Nagesh | [Quasi-Recurrent Neural Networks](https://arxiv.org/pdf/1611.01576v2.pdf) | 4/28/2017 | GS 906 |
-| 16 | Nick Klohen | [Implicitly incorporating morphological information into word embeddings](__TODO: Link__) | 5/5/2017 | GS 906 |
+| 16 | Nick Klohen | [Implicitly incorporating morphological information into word embeddings](https://arxiv.org/pdf/1701.02481.pdf) | 5/5/2017 | GS 906 |
 
 # Supplementary Materials
 
