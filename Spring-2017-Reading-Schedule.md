@@ -14,7 +14,7 @@
 |  10 | Gus Hahn-Powell | [Chains of Reasoning over Entities, Relations, and Text using Recurrent Neural Networks](https://arxiv.org/abs/1607.01426)| 3/24/2017 | GS 906 |
 | 11 | Heather Lent | [CHARAGRAM: Embedding Words and Sentences via Character n-grams](https://www.aclweb.org/anthology/D16-1157) | 3/31/2017 | GS 906 |
 | 12 | Enrique Noriega | [Coreference resolution using RL](http://nlp.stanford.edu/pubs/clark2016deep.pdf) | 4/7/2017 | GS 906 |
-| 13 | John Blazic | [Neural A* Parsing __TODO: Actual title__ ](__TODO: link__) | 4/14/2017 | GS 906 |
+| 13 | John Blazic | [Global Neural CCG Parsing with Optimality Guarantees](https://www.aclweb.org/anthology/D16-1262) | 4/14/2017 | GS 906 |
 | 14 | Marco Valenzuela | [Joint Extraction of Events and Entities within a Document Context](http://www.cs.cmu.edu/%7Ebishan/papers/joint_event_naacl16.pdf) | 4/21/2017 | GS 906 |
 | 15 | Ajay Nagesh | [Quasi-Recurrent Neural Networks](https://arxiv.org/pdf/1611.01576v2.pdf) | 4/28/2017 | GS 906 |
 | 16 | Nick Klohen | [Implicitly incorporating morphological information into word embeddings](https://arxiv.org/pdf/1701.02481.pdf) | 5/5/2017 | GS 906 |
