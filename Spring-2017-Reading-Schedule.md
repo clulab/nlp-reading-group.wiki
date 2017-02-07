@@ -5,9 +5,8 @@
 |  1 | Jack Dukatz| [Deciding the thought vector](http://gabgoh.github.io/ThoughtVectors/)      | 1/20/2017 | GS 906 |
 |  2 | Steven Bethard | [Learning to Transduce with Unbounded Memory](https://arxiv.org/pdf/1506.02516v3.pdf) | 1/27/2017 |GS 906 |
 |  3 | Megan Kittleson | [Robust Real-Time Music Transcription with a Compositional Hierarchical Model](http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0169411&type=printable) | 2/3/2017 | GS 906 |
-|  4 | Clayton Morrison | [Generative Adversarial Nets](https://papers.nips.cc/paper/5423-generative-adversarial-nets)| 2/10/2017 |GS 906 |
-|  5 | Robert Henderson | [Emergence of Gricean Maxims from Multi-Agent Decision Theory](http://nlp.stanford.edu/pubs/cards-naacl2013.pdf) | 2/17/2017 |GS 906 |
-|  6 | Dane Bell | [_Is an Image Worth More than a Thousand Words?_ On the Fine-Grain Semantic Differences between Visual and Linguistic Representations](https://lirias.kuleuven.be/bitstream/123456789/556239/1/CollellMoensCOLING2016.pdf) | 2/24/2017 | GS 906 |
+|  4 | Dane Bell | [_Is an Image Worth More than a Thousand Words?_ On the Fine-Grain Semantic Differences between Visual and Linguistic Representations](https://lirias.kuleuven.be/bitstream/123456789/556239/1/CollellMoensCOLING2016.pdf) | 2/10/2017 | GS 906 ||  5 | Robert Henderson | [Emergence of Gricean Maxims from Multi-Agent Decision Theory](http://nlp.stanford.edu/pubs/cards-naacl2013.pdf) | 2/17/2017 |GS 906 |
+|  6 | Clayton Morrison | [Generative Adversarial Nets](https://papers.nips.cc/paper/5423-generative-adversarial-nets)| 2/24/2017 |GS 906 |
 |  7 | Trevor Sullivan | [A Decomposable Attention Model for Natural Language Inference](http://aclweb.org/anthology/D/D16/D16-1244.pdf) | 3/3/2017 | GS 906 |
 |  8 | Michael Capizzi | [Deep Speech 2: End-to-End Speech Recognition in English and Mandarin](https://arxiv.org/abs/1512.02595) | 3/10/2017| GS 906 |
 | 9 | ---- | Spring Break | 3/17/2016| --- |
