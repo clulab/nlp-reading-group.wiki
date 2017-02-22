@@ -26,5 +26,5 @@ _Below is a list of any important related resources that the presenter has asked
 |Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
 | 2 | Steven Bethard | [Blogpost - sample code](https://iamtrask.github.io/2016/02/25/deepminds-neural-stack-machine/ ) | 1/27/2017 | 
-| 6 | Clay Morrison | [NIPS 2017 Tutorial](https://arxiv.org/pdf/1701.00160.pdf), [Blogpost - overview]( https://openai.com/blog/generative-models/), [Blogpost - sample code] (http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/), [NIPS 2016 workshop] (https://www.youtube.com/playlist?list=PLJscN9YDD1buxCitmej1pjJkR5PMhenTF) | 2/17/2017 |
+| 6 | Clay Morrison | [NIPS 2017 Tutorial](https://arxiv.org/pdf/1701.00160.pdf), [Blogpost - overview]( https://openai.com/blog/generative-models/), [Blogpost - sample code] (http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/), [NIPS 2016 workshop] (https://www.youtube.com/playlist?list=PLJscN9YDD1buxCitmej1pjJkR5PMhenTF) | 2/24/2017 |
 | 8 | Michael Capizzi | [Supplementary Notes](https://www.nervanasys.com/end-end-speech-recognition-neon/) | 11/4/2016 |
