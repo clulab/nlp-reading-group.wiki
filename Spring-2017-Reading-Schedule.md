@@ -25,5 +25,5 @@ _Below is a list of any important related resources that the presenter has asked
 
 |Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
-| 6 | Clay Morrison | [Tutorial](https://arxiv.org/pdf/1701.00160.pdf) [blogpost] https://openai.com/blog/generative-models/ | 2/17/2017 |
+| 6 | Clay Morrison | [Tutorial](https://arxiv.org/pdf/1701.00160.pdf) [blogpost]( https://openai.com/blog/generative-models/) | 2/17/2017 |
 | 8 | Michael Capizzi | [Supplementary Notes](https://www.nervanasys.com/end-end-speech-recognition-neon/) | 11/4/2016 |
