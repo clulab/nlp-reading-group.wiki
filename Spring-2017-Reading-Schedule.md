@@ -26,6 +26,6 @@ _Below is a list of any important related resources that the presenter has asked
 |Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
 | 2 | Steven Bethard | [Blogpost - sample code](https://iamtrask.github.io/2016/02/25/deepminds-neural-stack-machine/ ) | 1/27/2017 | 
-| 6 | Clay Morrison | [NIPS 2017 Tutorial](https://arxiv.org/pdf/1701.00160.pdf), [Blogpost - overview]( https://openai.com/blog/generative-models/), [Blogpost - sample code] (http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/), [NIPS 2016 workshop] (https://www.youtube.com/playlist?list=PLJscN9YDD1buxCitmej1pjJkR5PMhenTF), [Ian Goodfellow's slides](http://www.iangoodfellow.com/slides/2016-12-9-gans.pdf) | 2/24/2017 |
+| 6 | Clay Morrison | [NIPS 2017 Tutorial](https://arxiv.org/pdf/1701.00160.pdf), [Blogpost - overview]( https://openai.com/blog/generative-models/), [Blogpost - sample code](http://blog.aylien.com/introduction-generative-adversarial-networks-code-tensorflow/), [NIPS 2016 workshop](https://www.youtube.com/playlist?list=PLJscN9YDD1buxCitmej1pjJkR5PMhenTF), [Ian Goodfellow's slides](http://www.iangoodfellow.com/slides/2016-12-9-gans.pdf) | 2/24/2017 |
 | 7 | Trevor Sullivan | [Blogpost](https://explosion.ai/blog/deep-learning-formula-nlp), [code](https://github.com/explosion/spaCy/tree/master/examples/keras_parikh_entailment) | 3/3/2017
 | 8 | Michael Capizzi | [Blogpost](https://www.nervanasys.com/end-end-speech-recognition-neon/) | 3/10/2017 |
