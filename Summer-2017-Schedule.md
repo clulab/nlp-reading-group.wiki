@@ -1,5 +1,5 @@
 # Summer 2017 Get-Togethers
-At Connect, downtown from 3:30 - 5:00 every other Thursday.
+At Connect, downtown from 3:30 - 5:00 every other Thursday. <br>
 See this [map](https://drive.google.com/open?id=1xDcrzUs24GrJGCIGO4GhkAWCa4U&usp=sharing)
 
 |Order |     Presenter        | Topic           | Date  | Location |
