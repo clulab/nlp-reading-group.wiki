@@ -4,8 +4,8 @@ See this [map](https://drive.google.com/open?id=1xDcrzUs24GrJGCIGO4GhkAWCa4U&usp
 
 |Order |     Presenter        | Topic           | Date  | Location |
 |-------------:|:-------------|:-------------| -----:| ---:|
-|  1 | Michael Capizzi | Implemenation in [dynet](http://dynet.readthedocs.io/en/latest/index.html) of [DAN](https://cs.umd.edu/~miyyer/pubs/2015_acl_dan.pdf) and a [CNN](http://www.aclweb.org/anthology/D14-1181) | 5/25/2017 | Connect Big Conference Room |
-|  2 | ??? | ??? | 6/8/2017 | Connect Big Conference Room |
+|  1 | Michael Capizzi | Implemenation in [dynet](http://dynet.readthedocs.io/en/latest/index.html) of [DAN](https://cs.umd.edu/~miyyer/pubs/2015_acl_dan.pdf) and a [CNN](http://www.aclweb.org/anthology/D14-1181) | 5/23/2017 **3:00-4:30**| Connect Big Conference Room |
+|  2 | John Ivens | Implementation of [this paper](http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0169411&type=printable) | 6/8/2017 | Connect Big Conference Room |
 |  3 | ??? | ??? | 6/22/2017 | Connect Big Conference Room |
 |  4 | ??? | ??? | 7/6/2017 | ??? |
 |  5 | ??? | ??? | 7/20/2017 | Connect Big Conference Room |
