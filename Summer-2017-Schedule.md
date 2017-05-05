@@ -9,5 +9,5 @@ See this [map](https://drive.google.com/open?id=1xDcrzUs24GrJGCIGO4GhkAWCa4U&usp
 |  3 | ??? | ??? | 6/22/2017 | Connect Big Conference Room |
 |  4 | ??? | ??? | 7/6/2017 | ??? |
 |  5 | ??? | ??? | 7/20/2017 | Connect Big Conference Room |
-|  6 | ??? | ??? | 8/3/2017 | Connect Big Conference Room |
-|  7 | ??? | ??? | 8/17/2017 | Connect Big Conference Room |
+|  6 | Nick Kloehn | Experiments with `fasttext` embeddings, TBD | 8/3/2017 | Connect Big Conference Room |
+|  7 | John Blazic | Implementation of [this paper](https://www.aclweb.org/anthology/D16-1262) | 8/17/2017 | Connect Big Conference Room |
