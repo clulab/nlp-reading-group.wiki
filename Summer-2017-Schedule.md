@@ -9,4 +9,4 @@ See this [map](https://drive.google.com/open?id=1xDcrzUs24GrJGCIGO4GhkAWCa4U&usp
 |  3 | Robert Henderson | Progress report on new project "Composition and Construal in Recursive Neural Networks". Maybe read [this.](http://www.cl.cam.ac.uk/~sc609/pubs/cat_framework_2016.pdf) | 6/22/2017 | Connect Big Conference Room |
 |  5 | Michael Capizzi | Results on different implementations of phrase/sentence embeddings | 7/20/2017 | Connect Big Conference Room |
 |  6 | ~~Nick Kloehn~~ | ~~Experiments with `fasttext` [embeddings](https://github.com/facebookresearch/fastText/blob/master/pretrained-vectors.md), TBD~~ | ~~8/3/2017~~ | ~~Connect Big Conference Room~~ |
-|  7 | John Blazic | Implementation of [this paper](https://www.aclweb.org/anthology/D16-1262) | 8/17/2017 | Connect Big Conference Room |
+|  7 | John Blazic | Tackling bias in word vectors | 8/17/2017 | Connect Big Conference Room |
