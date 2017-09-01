@@ -4,7 +4,7 @@
 |-------------:|:-------------|:-------------| -----:| ---:|
 |  1 | Dane Bell| [Explaining Recurrent Neural Network Predictions in Sentiment Analysis](https://arxiv.org/abs/1706.07206)      | 9th Sep 2017 | GS 906 |
 |  2 | Jack Dukatz | [Deep Patient: An Unsupervised Representation to Predict the Future of Patients from the Electronic Health Records](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4869115/pdf/srep26094.pdf) | 15th Sep 2017 |GS 906 |
-|  3 | Megan Kittleson | [Robust Real-Time Music Transcription with a Compositional Hierarchical Model](http://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0169411&type=printable) | 2/3/2017 | GS 906 |
+|  3 | John Blazic | [Men Also Like Shopping: Reducing Gender Bias Using Corpus-level Constraints](https://arxiv.org/abs/1707.09457) | 22nd Sep 2017 | GS 906 |
 |  4 | Dane Bell | [_Is an Image Worth More than a Thousand Words?_ On the Fine-Grain Semantic Differences between Visual and Linguistic Representations](https://lirias.kuleuven.be/bitstream/123456789/556239/1/CollellMoensCOLING2016.pdf) | 2/10/2017 | GS 906 |
 |  5 | Enrique Noriega | [Coreference resolution using RL](http://nlp.stanford.edu/pubs/clark2016deep.pdf) | 2/17/2017 |GS 906 |
 |  6 | Clayton Morrison | [Generative Adversarial Nets](https://papers.nips.cc/paper/5423-generative-adversarial-nets) | 2/24/2017 |GS 906 |
