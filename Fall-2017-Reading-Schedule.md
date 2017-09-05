@@ -14,4 +14,4 @@ _Below is a list of any important related resources that the presenter has asked
 
 |Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
-| 1 | Dane Bell | [LRP for pixels](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140) [LRP tutorials and demos](http://heatmapping.org/) | 9/9/2017 | 
+| 1 | Dane Bell | [LRP for pixels](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140) and [LRP tutorials and demos](http://heatmapping.org/) | 9/9/2017 | 
