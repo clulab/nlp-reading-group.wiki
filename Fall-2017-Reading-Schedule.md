@@ -7,3 +7,11 @@
 |  3 | John Blazic | [Men Also Like Shopping: Reducing Gender Bias Using Corpus-level Constraints](https://arxiv.org/abs/1707.09457) | 22nd Sep 2017 | GS 906 |
 |  4 | Dane Bell | [_Discovering Structure in High-Dimensional Data Through Correlation Explanation (CorEx) / The Information Sieve (related to above) (ICML 2016)](https://arxiv.org/abs/1406.1222) | 10th October 2017 | GS 906 |
 
+
+# Supplementary Materials
+
+_Below is a list of any important related resources that the presenter has asked to be made available to the reading group._
+
+|Order |     Presenter        | Additional Resources  | Date  |
+|-------------:|:-------------|:-------------| -----:|
+| 1 | Dane Bell | [LRP for pixels](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140) [LRP tutorials and demos](http://heatmapping.org/) | 9/9/2017 | 
