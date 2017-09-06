@@ -1,13 +1,14 @@
-#(This is still under construction. Please dont edit. ~Mithun)
+(This is still under construction. Please dont edit. ~Mithun)
 
 |Order |     Presenter        | Paper           | Date  | Location |
 |-------------:|:-------------|:-------------| -----:| ---:|
-|  1 | Dane Bell| [Explaining Recurrent Neural Network Predictions in Sentiment Analysis](https://arxiv.org/abs/1706.07206)      | 9/9/2017 | GS 906 |
-|  2 | Jack Dukatz | [Deep Patient: An Unsupervised Representation to Predict the Future of Patients from the Electronic Health Records](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4869115/pdf/srep26094.pdf) | 9/15/2017 |GS 906 |
-|  3 | John Blazic | [Men Also Like Shopping: Reducing Gender Bias Using Corpus-level Constraints](https://arxiv.org/abs/1707.09457) | 9/22/2017 | GS 906 |
-|  4 | Marco/Clay| [Discovering Structure in High-Dimensional Data Through Correlation Explanation (CorEx) / The Information Sieve (related to above) (ICML 2016)](https://arxiv.org/abs/1406.1222) | 9/29/2017 | GS 906 |
-|  5 | Mihai|[Deep Learning for NLP Best Practices](http://ruder.io/deep-learning-nlp-best-practices/?utm_campaign=Artificial%2BIntelligence%2BWeekly&utm_medium=email&utm_source=Artificial_Intelligence_Weekly_66) | 10/6/2017 | GS 906 |
-|  6 | Enrique|[DeepPath: A Reinforcement Learning Method for Knowledge Graph Reasoning](https://arxiv.org/abs/1707.06690) | 13th Oct 2017 | GS 906 |
+|  1 | Dane Bell| [Explaining Recurrent Neural Network Predictions in Sentiment Analysis](https://arxiv.org/abs/1706.07206)      | 9th Sep 2017 | GS 906 |
+|  2 | Jack Dukatz | [Deep Patient: An Unsupervised Representation to Predict the Future of Patients from the Electronic Health Records](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4869115/pdf/srep26094.pdf) | 15th Sep 2017 |GS 906 |
+|  3 | John Blazic | [Men Also Like Shopping: Reducing Gender Bias Using Corpus-level Constraints](https://arxiv.org/abs/1707.09457) | 22nd Sep 2017 | GS 906 |
+|  4 | Marco/Clay| [Discovering Structure in High-Dimensional Data Through Correlation Explanation (CorEx) / The Information Sieve (related to above) (ICML 2016)](https://arxiv.org/abs/1406.1222) | 29th Sep 2017 | GS 906 |
+|  5 | Mihai Surdeanu|[Deep Learning for NLP Best Practices](http://ruder.io/deep-learning-nlp-best-practices/?utm_campaign=Artificial%2BIntelligence%2BWeekly&utm_medium=email&utm_source=Artificial_Intelligence_Weekly_66) |6th Oct 2017 | GS 906 |
+|  6 | Enrique Noriega|[DeepPath: A Reinforcement Learning Method for Knowledge Graph Reasoning](https://arxiv.org/abs/1707.06690) | 13th Oct 2017 | GS 906 |
+|  7 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
 
 
 
