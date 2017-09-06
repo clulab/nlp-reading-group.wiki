@@ -10,12 +10,11 @@
 |  6 | Enrique Noriega|[DeepPath: A Reinforcement Learning Method for Knowledge Graph Reasoning](https://arxiv.org/abs/1707.06690) | 13th Oct 2017 | GS 906 |
 |  7 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
 |  8 | Megan|[Understanding Deep Learning Requires Rethinking Generalization](https://openreview.net/forum?id=Sy8gdB9xx&noteId=Sy8gdB9xx) | 20th Oct 2017 | GS 906 |
-|  9 | Cathy Walsh|[Part-of-Speech Tagging from 97% to 100%: Is It Time for Some Linguistics?](http://machinelearningtext.pbworks.com/w/file/fetch/48157747/CICLing2011-manning-tagging.pdf) | 20th Oct 2017 | GS 906 |
-|  10 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
-|  11 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
-|  12 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
-|  13 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
-|  14 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
+|  9 | Cathy Walsh|[Part-of-Speech Tagging from 97% to 100%: Is It Time for Some Linguistics?](http://machinelearningtext.pbworks.com/w/file/fetch/48157747/CICLing2011-manning-tagging.pdf) | 27th Oct 2017 | GS 906 |
+|  10 | Nick |[Morph-fitting: Fine-Tuning Word Vector Spaces with Simple Language-Specific Rules](http://www.aclweb.org/anthology/P17-1006) | 10th Nov 2017 | GS 906 |
+|  11 | Michael Capizzi|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 17th Nov 2017 | GS 906 |
+|  12 | Enrique Noriega|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 1st Dec 2017 | GS 906 |
+|  13 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 8th Dec 2017 | GS 906 |
 
 
 
