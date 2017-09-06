@@ -7,7 +7,7 @@
 |  3 | John Blazic | [Men Also Like Shopping: Reducing Gender Bias Using Corpus-level Constraints](https://arxiv.org/abs/1707.09457) | 9/22/2017 | GS 906 |
 |  4 | Marco/Clay| [Discovering Structure in High-Dimensional Data Through Correlation Explanation (CorEx) / The Information Sieve (related to above) (ICML 2016)](https://arxiv.org/abs/1406.1222) | 9/29/2017 | GS 906 |
 |  5 | Mihai|[Deep Learning for NLP Best Practices](http://ruder.io/deep-learning-nlp-best-practices/?utm_campaign=Artificial%2BIntelligence%2BWeekly&utm_medium=email&utm_source=Artificial_Intelligence_Weekly_66) | 10/6/2017 | GS 906 |
-|  6 | Enrique|[DeepPath: A Reinforcement Learning Method for Knowledge Graph Reasoning](http://ruder.io/deep-learning-nlp-best-practices/?utm_campaign=Artificial%2BIntelligence%2BWeekly&utm_medium=email&utm_source=Artificial_Intelligence_Weekly_66) | 10/6/2017 | GS 906 |
+|  6 | Enrique|[DeepPath: A Reinforcement Learning Method for Knowledge Graph Reasoning](https://arxiv.org/abs/1707.06690) | 13th Oct 2017 | GS 906 |
 
 
 
