@@ -14,7 +14,7 @@
 |  10 | Nick |[Morph-fitting: Fine-Tuning Word Vector Spaces with Simple Language-Specific Rules](http://www.aclweb.org/anthology/P17-1006) | 10th Nov 2017 | GS 906 |
 |  11 | Michael Capizzi|[Adversarial Examples for Evaluating Reading Comprehension Systems](https://arxiv.org/pdf/1707.07328.pdf) | 17th Nov 2017 | GS 906 |
 |  12 | Enrique Noriega|[Evolution Strategies as a Scalable Alternative to Reinforcement Learning](https://arxiv.org/abs/1703.03864) | 1st Dec 2017 | GS 906 |
-|  13 | Adam King|[VERB HYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 8th Dec 2017 | GS 906 |
+|  13 | Adam King|[Learning to Paraphrase for Question Answering](https://arxiv.org/abs/1708.06022) | 8th Dec 2017 | GS 906 |
 
 
 
