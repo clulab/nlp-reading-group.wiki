@@ -1,7 +1,7 @@
 (This is still under construction. Please dont edit. ~Mithun)
 
 |Order |     Presenter        | Paper           | Date  | Location |
-|-------------:|:-------------|:-------------| -----:| ---:|
+|-------------:|:-------------|:-------------| ---------:| ---:|
 |  1 | Dane Bell| [Explaining Recurrent Neural Network Predictions in Sentiment Analysis](https://arxiv.org/abs/1706.07206)      | 9th Sep 2017 | GS 906 |
 |  2 | Jack Dukatz | [Deep Patient: An Unsupervised Representation to Predict the Future of Patients from the Electronic Health Records](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4869115/pdf/srep26094.pdf) | 15th Sep 2017 |GS 906 |
 |  3 | John Blazic | [Men Also Like Shopping: Reducing Gender Bias Using Corpus-level Constraints](https://arxiv.org/abs/1707.09457) | 22nd Sep 2017 | GS 906 |
@@ -9,6 +9,13 @@
 |  5 | Mihai Surdeanu|[Deep Learning for NLP Best Practices](http://ruder.io/deep-learning-nlp-best-practices/?utm_campaign=Artificial%2BIntelligence%2BWeekly&utm_medium=email&utm_source=Artificial_Intelligence_Weekly_66) |6th Oct 2017 | GS 906 |
 |  6 | Enrique Noriega|[DeepPath: A Reinforcement Learning Method for Knowledge Graph Reasoning](https://arxiv.org/abs/1707.06690) | 13th Oct 2017 | GS 906 |
 |  7 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
+|  8 | Mithun Paul|[Understanding Deep Learning Requires Rethinking Generalization](https://openreview.net/forum?id=Sy8gdB9xx&noteId=Sy8gdB9xx) / (https://blog.acolyer.org/2017/05/11/understanding-deep-learning-requires-re-thinking-generalization/)| 20th Oct 2017 | GS 906 |
+|  9 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
+|  10 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
+|  11 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
+|  12 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
+|  13 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
+|  14 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
 
 
 
