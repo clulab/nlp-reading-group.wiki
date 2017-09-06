@@ -9,7 +9,7 @@
 |  5 | Mihai Surdeanu|[Deep Learning for NLP Best Practices](http://ruder.io/deep-learning-nlp-best-practices/?utm_campaign=Artificial%2BIntelligence%2BWeekly&utm_medium=email&utm_source=Artificial_Intelligence_Weekly_66) |6th Oct 2017 | GS 906 |
 |  6 | Enrique Noriega|[DeepPath: A Reinforcement Learning Method for Knowledge Graph Reasoning](https://arxiv.org/abs/1707.06690) | 13th Oct 2017 | GS 906 |
 |  7 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
-|  8 | Mithun Paul|[Understanding Deep Learning Requires Rethinking Generalization](https://openreview.net/forum?id=Sy8gdB9xx&noteId=Sy8gdB9xx) / (https://blog.acolyer.org/2017/05/11/understanding-deep-learning-requires-re-thinking-generalization/)| 20th Oct 2017 | GS 906 |
+|  8 | Mithun Paul|[Understanding Deep Learning Requires Rethinking Generalization](https://openreview.net/forum?id=Sy8gdB9xx&noteId=Sy8gdB9xx) [blog] (https://blog.acolyer.org/2017/05/11/understanding-deep-learning-requires-re-thinking-generalization/)| 20th Oct 2017 | GS 906 |
 |  9 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
 |  10 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
 |  11 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 20th Oct 2017 | GS 906 |
