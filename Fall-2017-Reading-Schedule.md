@@ -1,12 +1,4 @@
 (Please scroll down for supplementary reading materials suggested by the respective presenters.)
-{| class="wikitable" style="width: 60%; height: 200px;"
-|-
-| Top-left-cell || Top-center-cell || Top-right-cell
-|- style="height: 100px;"
-| Middle-left-cell || style="width: 200px;" | Middle-center-cell || Middle-right-cell
-|-
-| Bottom-left-cell || Bottom-center-cell || Bottom-right-cell
-|}
 
 |Order |     Presenter        | Paper           | Date    | Location 
 |:-------------|:-------------|:-------------|:---------------| ---
