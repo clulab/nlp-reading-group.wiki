@@ -1,7 +1,7 @@
 (This is still under construction. Please dont edit. ~Mithun)
 
 |Order |     Presenter        | Paper           | Date of Presentation        | Location |
-|-------------:|:-------------|:-------------| -------:| ---:|
+|-------------:|:-------------|:-------------|:-------| ---:|
 |  1 | Dane Bell| [Explaining Recurrent Neural Network Predictions in Sentiment Analysis](https://arxiv.org/abs/1706.07206)      | 9th Sep 2017 | GS 906 |
 |  2 | Jack Dukatz | [Deep Patient: An Unsupervised Representation to Predict the Future of Patients from the Electronic Health Records](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4869115/pdf/srep26094.pdf) | 15th Sep 2017 |GS 906 |
 |  3 | John Blazic | [Men Also Like Shopping: Reducing Gender Bias Using Corpus-level Constraints](https://arxiv.org/abs/1707.09457) | 22nd Sep 2017 | GS 906 |
@@ -28,4 +28,4 @@ _Below is a list of any important related resources that the presenter has asked
 |-------------:|:-------------|:-------------| -----:|
 | 1 | Dane Bell | [LRP for pixels](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140) and [LRP tutorials and demos](http://heatmapping.org/) | 9/9/2017 | 
 |  8 | Megan|[blog](https://blog.acolyer.org/2017/05/11/understanding-deep-learning-requires-re-thinking-generalization/)| 27th Oct 2017|
-|  9 | Cathy Walsh|[ Linguistically Naive != Language Independent: Why NLP Needs Linguistic Typology(http://www.aclweb.org/anthology/W/W09/W09-0106.pdf) | 3rd Nov 2017 | GS 906 |
+|  9 | Cathy Walsh|[ Linguistically Naive != Language Independent: Why NLP Needs Linguistic Typology](http://www.aclweb.org/anthology/W/W09/W09-0106.pdf) | 3rd Nov 2017 | GS 906 |
