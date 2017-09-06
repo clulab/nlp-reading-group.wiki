@@ -1,4 +1,4 @@
-# Reading Schedule for Fall 2017 (under construction)
+#(This is still under construction. Please dont edit. ~Mithun)
 
 |Order |     Presenter        | Paper           | Date  | Location |
 |-------------:|:-------------|:-------------| -----:| ---:|
