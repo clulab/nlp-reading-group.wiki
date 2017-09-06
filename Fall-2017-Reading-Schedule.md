@@ -12,9 +12,9 @@
 |  8 | Megan|[Understanding Deep Learning Requires Rethinking Generalization](https://openreview.net/forum?id=Sy8gdB9xx&noteId=Sy8gdB9xx) | 20th Oct 2017 | GS 906 |
 |  9 | Cathy Walsh|[Part-of-Speech Tagging from 97% to 100%: Is It Time for Some Linguistics?](http://machinelearningtext.pbworks.com/w/file/fetch/48157747/CICLing2011-manning-tagging.pdf) | 27th Oct 2017 | GS 906 |
 |  10 | Nick |[Morph-fitting: Fine-Tuning Word Vector Spaces with Simple Language-Specific Rules](http://www.aclweb.org/anthology/P17-1006) | 10th Nov 2017 | GS 906 |
-|  11 | Michael Capizzi|[Adversarial Examples for Evaluating Reading Comprehension Systems](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 17th Nov 2017 | GS 906 |
-|  12 | Enrique Noriega|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 1st Dec 2017 | GS 906 |
-|  13 | Mithun Paul|[VERB PHYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 8th Dec 2017 | GS 906 |
+|  11 | Michael Capizzi|[Adversarial Examples for Evaluating Reading Comprehension Systems](https://arxiv.org/pdf/1707.07328.pdf) | 17th Nov 2017 | GS 906 |
+|  12 | Enrique Noriega|[Evolution Strategies as a Scalable Alternative to Reinforcement Learning](https://arxiv.org/abs/1703.03864) | 1st Dec 2017 | GS 906 |
+|  13 | Adam King|[VERB HYSICS: Relative Physical Knowledge of Actions and Objects](http://www.aclweb.org/anthology/P/P17/P17-1025.pdf) | 8th Dec 2017 | GS 906 |
 
 
 
@@ -28,3 +28,4 @@ _Below is a list of any important related resources that the presenter has asked
 | 1 | Dane Bell | [LRP for pixels](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140) and [LRP tutorials and demos](http://heatmapping.org/) | 9/9/2017 | 
 |  8 | Megan|[blog](https://blog.acolyer.org/2017/05/11/understanding-deep-learning-requires-re-thinking-generalization/)| 27th Oct 2017|
 |  9 | Cathy Walsh|[ Linguistically Naive != Language Independent: Why NLP Needs Linguistic Typology](http://www.aclweb.org/anthology/W/W09/W09-0106.pdf) | 3rd Nov 2017 | GS 906 |
+|  12 | Enrique Noriega|[Blog](https://blog.openai.com/evolution-strategies/) | 1st Dec 2017 | GS 906 |
