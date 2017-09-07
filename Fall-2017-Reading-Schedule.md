@@ -27,7 +27,7 @@ _Below is a list of any important related resources that the presenter has asked
 
 |Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
-| 1 | Dane Bell | [LRP for pixels](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140) and [LRP tutorials and demos](http://heatmapping.org/) | 9/9/2017 | 
+| 1 | Dane Bell | [LRP for pixels](http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0130140), [convolutional LRP for NLP](https://arxiv.org/abs/1606.07298) and [LRP tutorials and demos](http://heatmapping.org/) | 9/9/2017 | 
 |  8 | Megan|[blog](https://blog.acolyer.org/2017/05/11/understanding-deep-learning-requires-re-thinking-generalization/)| 27th Oct 2017|
 |  9 | Cathy Walsh|[ Linguistically Naive != Language Independent: Why NLP Needs Linguistic Typology](http://www.aclweb.org/anthology/W/W09/W09-0106.pdf) | 3rd Nov 2017 | GS 906 |
 |  12 | Enrique Noriega|[Blog](https://blog.openai.com/evolution-strategies/) | 1st Dec 2017 | GS 906 |
