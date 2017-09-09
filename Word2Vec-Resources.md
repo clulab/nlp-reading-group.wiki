@@ -1,4 +1,4 @@
-#Word2Vec Resources
+# Word2Vec Resources
 | Resource Description | Type |  Link |
 |---|---|---|
 | tutorial of `w2v` and `Paragraph2Vec` | jupyter notebook | http://nbviewer.ipython.org/github/fbkarsdorp/doc2vec/blob/master/doc2vec.ipynb|
