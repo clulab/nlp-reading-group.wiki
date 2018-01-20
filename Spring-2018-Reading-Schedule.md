@@ -7,11 +7,11 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 |Order |     Presenter        | Paper           | Date  | Location |
 |-------------:|:-------------|:-------------| -----:| ---:|
 | 1 | John | [Distilling a neural network into a soft decision tree](https://arxiv.org/pdf/1711.09784.pdf) | 01/26/2018 | GS 856 |
-| 2 | Cathy | [A causal framework for explaining the predictions of black-box sequence-to-sequence models](http://aclweb.org/anthology/D17-1042)  | 02/02/18 | GS 856 |
+| 2 | Cathy | [A causal framework for explaining the predictions of black-box sequence-to-sequence models](http://aclweb.org/anthology/D17-1042)  | 02/02/2018 | GS 856 |
 | 3 | Andrew | [Tagging Ingush](http://www.aclweb.org/anthology/W16-4020) + [Bootstrapping a dependency parser for Maltese](http://www.let.rug.nl/festschriftnerbonne/36.%20Tiedemann%20&%20van%20der%20Plas.pdf) | 02/09/2018 | GS 856 |
 | 4 | Masha | [Deep learning: A critical appraisal](https://arxiv.org/pdf/1801.00631.pdf) | 02/16/2018 | GS 856 |
 | 5 | Jack | [Word translation without parallel data](https://arxiv.org/pdf/1710.04087.pdf) + [Unsupervised machine translation using monolingual corpora only](https://arxiv.org/pdf/1711.00043.pdf) | 02/23/2018 | GS 856 |
-| 6 | Becky | [A mention-ranking model for abstract anaphora resolution](https://pdfs.semanticscholar.org/23cb/3177bda037ce280c961bd5942a704f36a8dd.pdf) | 02/03/18 | GS 856 |
+| 6 | Becky | [A mention-ranking model for abstract anaphora resolution](https://pdfs.semanticscholar.org/23cb/3177bda037ce280c961bd5942a704f36a8dd.pdf) | 02/03/2018 | GS 856 |
 | 7 | Adam | [The lifted matrix-space model for semantic composition](https://arxiv.org/pdf/1711.03602.pdf) | 03/16/2018 | GS 856 |
 | 8 | Ajay | [Semi-supervised learning with ladder networks](https://arxiv.org/pdf/1507.02672.pdf) + [Mean teachers are better role models](https://arxiv.org/pdf/1703.01780.pdf) | 03/23/2018 | GS 856 |
 | 9 | Fan | [Neighborhood mixture model for knowledge base completion](http://www.aclweb.org/anthology/K16-1005) | 03/30/2018 | GS 856 |
