@@ -16,7 +16,7 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 | 8 | Ajay | [Semi-supervised learning with ladder networks](https://arxiv.org/pdf/1507.02672.pdf) + [Mean teachers are better role models](https://arxiv.org/pdf/1703.01780.pdf) | 03/23/2018 | GS 856 |
 | 9 | Fan | [Neighborhood mixture model for knowledge base completion](http://www.aclweb.org/anthology/K16-1005) | 03/30/2018 | GS 856 |
 | 10 | Enrique | [A unified approach to interpreting model predictions](https://arxiv.org/pdf/1705.07874.pdf) | 04/06/2018 | GS 856 |
-| 11 | Dongfang | [Attention is all you need](https://arxiv.org/pdf/1706.03762.pdf) + Attention is lying | 04/13/2018 | GS 856 |
+| 11 | Dongfang | [Attention is all you need](https://arxiv.org/pdf/1706.03762.pdf) | 04/13/2018 | GS 856 |
 | 12 | Nick | [All that is English may be Hindi](https://arxiv.org/pdf/1707.08446.pdf) | 04/20/2018 | GS 856 |
 | 13 | Mithun | [Extracting automata from recurrent neural networks using queries and counterexamples](https://arxiv.org/pdf/1711.09576.pdf) | 04/27/2018 | GS 856 |
 
