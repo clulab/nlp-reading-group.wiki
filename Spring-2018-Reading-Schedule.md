@@ -13,8 +13,8 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 | 5 | Jack | [Word translation without parallel data](https://arxiv.org/pdf/1710.04087.pdf) + [Unsupervised machine translation using monolingual corpora only](https://arxiv.org/pdf/1711.00043.pdf) | 02/23/2018 | GS 856 |
 | 6 | Becky | [A mention-ranking model for abstract anaphora resolution](https://pdfs.semanticscholar.org/23cb/3177bda037ce280c961bd5942a704f36a8dd.pdf) | 03/02/2018 | GS 856 |
 | 7 | Adam | [The lifted matrix-space model for semantic composition](https://arxiv.org/pdf/1711.03602.pdf) | 03/16/2018 | GS 856 |
-| 8 | Ajay | [Semi-supervised learning with ladder networks](https://arxiv.org/pdf/1507.02672.pdf) + [Mean teachers are better role models](https://arxiv.org/pdf/1703.01780.pdf) | 03/23/2018 | GS 856 |
-| 9 | Fan | [Neighborhood mixture model for knowledge base completion](http://www.aclweb.org/anthology/K16-1005) | 03/30/2018 | GS 856 |
+| 8 | Fan | [Neighborhood mixture model for knowledge base completion](http://www.aclweb.org/anthology/K16-1005) | 03/23/2018 | GS 856 |
+| 9 | Ajay | [Semi-supervised learning with ladder networks](https://arxiv.org/pdf/1507.02672.pdf) + [Mean teachers are better role models](https://arxiv.org/pdf/1703.01780.pdf) | 03/30/2018 | GS 856 |
 | 10 | Enrique | [A unified approach to interpreting model predictions](https://arxiv.org/pdf/1705.07874.pdf) | 04/06/2018 | GS 856 |
 | 11 | Dongfang | [Attention is all you need](https://arxiv.org/pdf/1706.03762.pdf) | 04/13/2018 | GS 856 |
 | 12 | Nick | [All that is English may be Hindi](https://arxiv.org/pdf/1707.08446.pdf) | 04/20/2018 | GS 856 |
