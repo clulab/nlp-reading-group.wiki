@@ -30,4 +30,5 @@ _Below is a list of any important related resources that the presenter has asked
 |Order |     Presenter        | Additional Resources  | Date  |
 |-------------:|:-------------|:-------------| -----:|
 | 4 | Masha | **blog:** [In defense of skepticism about deep learning](https://medium.com/@GaryMarcus/in-defense-of-skepticism-about-deep-learning-6e8bfd5ae0f1) | 02/16/2018 |
+| 9 | Ajay | **blog:** [Semi-supervised image classification explained](https://thecuriousaicompany.com/mean-teacher/) | 03/30/2018 |
 | 11 | Dongfang | **blog:** [The Transformer – Attention is all you need](https://mchromiak.github.io/articles/2017/Sep/12/Transformer-Attention-is-all-you-need/#.WmKOUnXyu00) | 04/13/2018 |
