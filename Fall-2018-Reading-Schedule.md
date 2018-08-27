@@ -7,7 +7,7 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 |Order |     Presenter        | Paper           | Date  | Location |
 |-------------:|:-------------|:-------------| -----:| ---:|
 | 1 | Steve | [Finding syntax in human encephalography with beam search](https://arxiv.org/pdf/1806.04127.pdf) | 08/31/2018 | GS 856 |
-| 2 | Becky and Joe | [Cross-validation for selecting a model selection procedure](https://www.sciencedirect.com/science/article/pii/S0304407615000305)+[the COLING one here]()  | 09/07/2018 | GS 856 |
+| 2 | Becky and Joe | [Cross-validation for selecting a model selection procedure](https://www.sciencedirect.com/science/article/pii/S0304407615000305)+[Using J-K-fold Cross Validation to Reduce Variance When Tuning NLP Models](http://aclweb.org/anthology/C18-1252)  | 09/07/2018 | GS 856 |
 | 3 | Fan | [SWAG: A Large-Scale Adversarial Dataset for Grounded Commonsense Inference](https://arxiv.org/pdf/1808.05326.pdf) | 09/14/2018 | GS 856 |
 | 4 | Sandeep | [Dynamic Multi-Level, Multi-Task Learning for Sentence Simplification](https://arxiv.org/pdf/1806.07304.pdf) +[Scheduled Multi-Task Learning: From Syntax to Translation](https://arxiv.org/pdf/1804.08915.pdf) | 09/21/2018 | GS 856 |
 | 5 | Zheng | [InfoGAN: Interpretable Representation Learning by Information Maximizing Generative Adversarial Nets](https://arxiv.org/pdf/1606.03657.pdf) | 09/28/2018 | GS 856 |
