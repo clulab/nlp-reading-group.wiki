@@ -28,3 +28,4 @@ _Below is a list of any important related resources that the presenter has asked
 |-------------:|:-------------|:-------------| -----:|
 | 5 | Zheng | **git repo:** [InfoGAN](https://github.com/openai/InfoGAN) | 09/28/2018 |
 | 5 | Zheng | **paper:** [GAN](https://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf) | 09/28/2018 |
+| 5 | Zheng | **blog:** [InofGAN](https://www.kdnuggets.com/2017/11/infogan-generative-adversarial-networks-part3.html) | 09/28/2018 |
