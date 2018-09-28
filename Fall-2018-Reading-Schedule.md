@@ -20,3 +20,11 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 | 12 | Mithun | [Automatic Stance Detection Using End-to-End Memory Networks](http://aclweb.org/anthology/N18-1070) + [360° Stance Detection](https://aclweb.org/anthology/N18-5007) + [Cross-Lingual Cross-Platform Rumor Verification Pivoting on Multimedia Content](https://arxiv.org/pdf/1808.04911.pdf) + [Can Rumour Stance Alone Predict Veracity?](http://aclweb.org/anthology/C18-1284) + [Satirical News Detection and Analysis using Attention Mechanism and](http://aclweb.org/anthology/D17-1211) + [Automatic Detection of Fake News](http://aclweb.org/anthology/C18-1287) | 11/16/2018 | GS 856 |
 | 13 | Enrique | [Authorless Topic Models: Biasing Models Away from Known Structure](http://aclweb.org/anthology/C18-1329) | 11/30/2018 | GS 856 |
 
+# Supplementary Materials
+
+_Below is a list of any important related resources that the presenter has asked to be made available to the reading group._
+
+|Order |     Presenter        | Additional Resources  | Date  |
+|-------------:|:-------------|:-------------| -----:|
+| 5 | Zheng | **git repo:** [InfoGAN](https://github.com/openai/InfoGAN) | 09/28/2018 |
+| 5 | Zheng | **paper:** [GAN](https://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf) | 09/28/2018 |
