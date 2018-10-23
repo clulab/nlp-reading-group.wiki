@@ -5,7 +5,7 @@ _Presenters: It will be helpful if you can do a 5 min primer of all the new term
 _Readers: Please scroll down for supplementary reading materials suggested by the respective presenters._
 
 |Order |     Presenter        | Paper           | Date  | Location | Slides |
-|-------------:|:-------------|:-------------| -----:| ---:| |
+|-------------:|:-------------|:-------------| -----:| ---:| -:|
 | 1 | Steve | [Finding syntax in human encephalography with beam search](http://www.aclweb.org/anthology/P18-1254) | 08/31/2018 | GS 856 |
 | 2 | Becky and Joe | [Cross-validation for selecting a model selection procedure](https://www.sciencedirect.com/science/article/pii/S0304407615000305)+[Using J-K-fold Cross Validation to Reduce Variance When Tuning NLP Models](http://aclweb.org/anthology/C18-1252)  | 09/07/2018 | GS 856 |
 | 3 | Fan | [SWAG: A Large-Scale Adversarial Dataset for Grounded Commonsense Inference](https://rowanzellers.com/swag/) | 09/14/2018 | GS 856 |
