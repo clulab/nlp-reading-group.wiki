@@ -6,7 +6,7 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 
 |Order |     Presenter        | Paper           | Date  | Location | Slides |
 |-------------:|:-------------|:-------------| -----:| ---:| -:|
-| 1 | Mithun | [Finding syntax in human encephalography with beam search](http://www.aclweb.org/anthology/P18-1254) | 08/31/2018 | GS 856 |
+| 1 | Mithun | [Transfer Learning for Sequences via Learning to Collocate](https://openreview.net/forum?id=ByldlhAqYQ), Cross-Pair Text Representations for Answer Sentence Selection,Multi-Adversarial Domain Adaptation, Strong Baselines for Neural Semi-supervised Learning under Domain Shift | 01/25/2019 | GS 856 |
 | 2 | Becky and Joe | [Cross-validation for selecting a model selection procedure](https://www.sciencedirect.com/science/article/pii/S0304407615000305)+[Using J-K-fold Cross Validation to Reduce Variance When Tuning NLP Models](http://aclweb.org/anthology/C18-1252)  | 09/07/2018 | GS 856 |
 | 3 | Fan | [SWAG: A Large-Scale Adversarial Dataset for Grounded Commonsense Inference](https://rowanzellers.com/swag/) | 09/14/2018 | GS 856 | [link](https://github.com/clulab/nlp-reading-group/blob/master/slides/Fan-SWAG.pptx)|
 | 4 | Sandeep | [Dynamic Multi-Level, Multi-Task Learning for Sentence Simplification](http://aclweb.org/anthology/C18-1039) +[Scheduled Multi-Task Learning: From Syntax to Translation](http://aclweb.org/anthology/Q18-1017) | 09/21/2018 | GS 856 |
