@@ -15,18 +15,8 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 | 7 | Sina | [Conditional BERT Contextual Augmentation](https://arxiv.org/abs/1812.06705) | 15/03/2019 | GS 856 |
 | 8 | Zhengzhong | [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing](http://proceedings.mlr.press/v48/kumar16.html) | 22/03/2019 | GS 856 |
 | 9 | Masha | [Learning to Learn Semantic Parsers from Natural Language Supervision](https://aclanthology.info/papers/D18-1195/d18-1195) | 29/03/2019 | GS 856 |
-| 10 | Andrew | [The Emergence of Semantics in Neural Network Representations of Visual Information](http://aclweb.org/anthology/N18-2122) | 11/02/2018 | GS 856 |
-| 11 | Mihai | [Constructing Datasets for Multi-hop Reading Comprehension Across Documents](https://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00021) | 11/09/2018 | GS 856 |
+| 10 | Dr.Xu | [Hierarchical Losses and New Resources for Fine-grained Entity Typing and Linking](http://aclweb.org/anthology/P18-1010) | 05/04/2019 | GS 856 |
+| 11 | Zheng | [Learning Explanatory Rules from Noisy Data](https://www.ijcai.org/proceedings/2018/0792.pdf) | 12/04/2019 | GS 856 |
 | 12 | Mithun | [Automatic Stance Detection Using End-to-End Memory Networks](http://aclweb.org/anthology/N18-1070) + [360° Stance Detection](https://aclweb.org/anthology/N18-5007) + [Cross-Lingual Cross-Platform Rumor Verification Pivoting on Multimedia Content](https://arxiv.org/pdf/1808.04911.pdf) + [Can Rumour Stance Alone Predict Veracity?](http://aclweb.org/anthology/C18-1284) + [Satirical News Detection and Analysis using Attention Mechanism and](http://aclweb.org/anthology/D17-1211) + [Automatic Detection of Fake News](http://aclweb.org/anthology/C18-1287) | 11/16/2018 | GS 856 |
 | 13 | Enrique | [Authorless Topic Models: Biasing Models Away from Known Structure](http://aclweb.org/anthology/C18-1329) | 11/30/2018 | GS 856 |
 
-# Supplementary Materials
-
-_Below is a list of any important related resources that the presenter has asked to be made available to the reading group._
-
-|Order |     Presenter        | Additional Resources  | Date  |
-|-------------:|:-------------|:-------------| -----:|
-| 5 | Zheng | **git repo:** [InfoGAN](https://github.com/openai/InfoGAN) | 09/28/2018 |
-| 5 | Zheng | **paper:** [GAN](https://papers.nips.cc/paper/5423-generative-adversarial-nets.pdf) | 09/28/2018 |
-| 5 | Zheng | **blog:** [InofGAN](https://www.kdnuggets.com/2017/11/infogan-generative-adversarial-networks-part3.html) | 09/28/2018 |
-| 9 | Dongfang and Egoitz | **related papers:** [Pre Trained Language Models](https://github.com/clulab/nlp-reading-group/blob/master/slides/Pre-trained%20Language%20Models.docx) | 10/26/2018 |
