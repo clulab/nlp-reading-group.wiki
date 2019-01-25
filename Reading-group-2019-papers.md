@@ -17,6 +17,5 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 | 9 | Masha | [Learning to Learn Semantic Parsers from Natural Language Supervision](https://aclanthology.info/papers/D18-1195/d18-1195) | 29/03/2019 | GS 856 |
 | 10 | Dr.Xu | [Hierarchical Losses and New Resources for Fine-grained Entity Typing and Linking](http://aclweb.org/anthology/P18-1010) | 05/04/2019 | GS 856 |
 | 11 | Zheng | [Learning Explanatory Rules from Noisy Data](https://www.ijcai.org/proceedings/2018/0792.pdf) | 12/04/2019 | GS 856 |
-| 12 | Mithun | [Automatic Stance Detection Using End-to-End Memory Networks](http://aclweb.org/anthology/N18-1070) + [360° Stance Detection](https://aclweb.org/anthology/N18-5007) + [Cross-Lingual Cross-Platform Rumor Verification Pivoting on Multimedia Content](https://arxiv.org/pdf/1808.04911.pdf) + [Can Rumour Stance Alone Predict Veracity?](http://aclweb.org/anthology/C18-1284) + [Satirical News Detection and Analysis using Attention Mechanism and](http://aclweb.org/anthology/D17-1211) + [Automatic Detection of Fake News](http://aclweb.org/anthology/C18-1287) | 11/16/2018 | GS 856 |
-| 13 | Enrique | [Authorless Topic Models: Biasing Models Away from Known Structure](http://aclweb.org/anthology/C18-1329) | 11/30/2018 | GS 856 |
-
+| 12 | Mihai | [Transformer Networks paper](https://papers.nips.cc/paper/5854-spatial-transformer-networks.pdf) | 19/04/2019 | GS 856 |
+| 13 | Peter | [Summary of Peter Jansen's recent signal-to-noise ration / graph-traversal papers]| 26/04/2019 | GS 856 |
