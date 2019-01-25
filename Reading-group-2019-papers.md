@@ -12,8 +12,8 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 | 4 | Enrique | [N-ary Relation Extraction using Graph State LSTM](http://aclweb.org/anthology/D18-1246) | 15/02/2019 | GS 856 |
 | 5 | Fan | [Traversing Knowledge Graphs in Vector Space] (http://www.emnlp2015.org/proceedings/EMNLP/pdf/EMNLP038.pdf) | 22/2/2019 | GS 856 |
 | 6 | Mohammed | [Mem2Seq: Effectively Incorporating Knowledge Bases into End-to-End Task-Oriented Dialog Systems](http://aclweb.org/anthology/P18-1136)  | 01/03/2019 | GS 856 |
-| 7 | John C. | [Whodunnit? Crime Drama as a Case for Natural Language Understanding](http://aclweb.org/anthology/Q18-1001) | 10/12/2018 | GS 856 |
-| 8 | Zhengzhong | [Sharp Nearby, Fuzzy Far Away: How Neural Language Models Use Context](http://aclweb.org/anthology/P18-1027) | 10/19/2018 | GS 856 |[link](https://github.com/clulab/nlp-reading-group/blob/master/slides/zhengzhong_reading_group.pptx)
+| 7 | Sina | [Conditional BERT Contextual Augmentation](https://arxiv.org/abs/1812.06705) | 15/03/2019 | GS 856 |
+| 8 | Zhengzhong | [Ask Me Anything: Dynamic Memory Networks for Natural Language Processing](http://proceedings.mlr.press/v48/kumar16.html) | 22/03/2019 | GS 856 |
 | 9 | Dongfang and Egoitz | [Deep contextualized word representations (ELMo, AllenInst w/ Zettlemoyer)](http://www.aclweb.org/anthology/N18-1202) + [Improving Language Understanding by Generative Pre-Training](https://s3-us-west-2.amazonaws.com/openai-assets/research-covers/language-unsupervised/language_understanding_paper.pdf) | 10/26/2018 | GS 856 |
 | 10 | Andrew | [The Emergence of Semantics in Neural Network Representations of Visual Information](http://aclweb.org/anthology/N18-2122) | 11/02/2018 | GS 856 |
 | 11 | Mihai | [Constructing Datasets for Multi-hop Reading Comprehension Across Documents](https://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00021) | 11/09/2018 | GS 856 |
