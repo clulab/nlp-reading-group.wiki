@@ -7,7 +7,7 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 |Order |     Presenter        | Paper           | Date  | Location | Slides |
 |-------------:|:-------------|:-------------| -----:| ---:| -:|
 | 1 | Mithun | [Transfer Learning for Sequences via Learning to Collocate](https://openreview.net/forum?id=ByldlhAqYQ), Cross-Pair Text Representations for Answer Sentence Selection,Multi-Adversarial Domain Adaptation, Strong Baselines for Neural Semi-supervised Learning under Domain Shift | 01/25/2019 | GS 856 |
-| 2 | Mihai | [Transformer Networks paper](https://papers.nips.cc/paper/5854-spatial-transformer-networks.pdf) | 19/04/2019 | GS 856 |
+| 2 | Mihai | [BERT and Attention Is All You Need](https://papers.nips.cc/paper/7181-attention-is-all-you-need.pdf) | 19/04/2019 | GS 856 |
 | 3 | Rianne | [Adversarially Regularising Neural NLI Models to Integrate Logical Background Knowledge](http://aclweb.org/anthology/K18-1007) | 08/02/2019 | GS 856 | 
 | 4 | Enrique | [N-ary Relation Extraction using Graph State LSTM](http://aclweb.org/anthology/D18-1246) | 15/02/2019 | GS 856 |
 | 5 | Fan | [Traversing Knowledge Graphs in Vector Space] (http://www.emnlp2015.org/proceedings/EMNLP/pdf/EMNLP038.pdf) | 22/2/2019 | GS 856 |
