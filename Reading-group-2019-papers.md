@@ -17,5 +17,5 @@ _Readers: Please scroll down for supplementary reading materials suggested by th
 | 9 | Masha | [Learning to Learn Semantic Parsers from Natural Language Supervision](https://aclanthology.info/papers/D18-1195/d18-1195) | 29/03/2019 | GS 856 |
 | 10 | Dongfang | [Hierarchical Losses and New Resources for Fine-grained Entity Typing and Linking](http://aclweb.org/anthology/P18-1010) | 05/04/2019 | GS 856 |
 | 11 | Zheng | [Learning Explanatory Rules from Noisy Data](https://www.ijcai.org/proceedings/2018/0792.pdf) | 12/04/2019 | GS 856 |
-| 12 | Vikas | [Active Bias: Training More Accurate Neural Networks by Emphasizing High Variance Samples](https://papers.nips.cc/paper/6701-active-bias-training-more-accurate-neural-networks-by-emphasizing-high-variance-samples.pdf) | 01/02/2010 | GS 856 |
+~~| 12 | Vikas | [Active Bias: Training More Accurate Neural Networks by Emphasizing High Variance Samples](https://papers.nips.cc/paper/6701-active-bias-training-more-accurate-neural-networks-by-emphasizing-high-variance-samples.pdf) | 01/02/2010 | GS 856 |~~
 | 13 | Peter | [Summary of Peter Jansen's recent signal-to-noise ration / graph-traversal papers]| 26/04/2019 | GS 856 |
