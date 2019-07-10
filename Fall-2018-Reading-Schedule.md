@@ -1,9 +1,5 @@
 # Reading Schedule for Fall 2018
 
-_Presenters: It will be helpful if you can do a 5 min primer of all the new terms in the paper you are presenting._
-
-_Readers: Please scroll down for supplementary reading materials suggested by the respective presenters._
-
 |Order |     Presenter        | Paper           | Date  | Location | Slides |
 |-------------:|:-------------|:-------------| -----:| ---:| -:|
 | 1 | Steve | [Finding syntax in human encephalography with beam search](http://www.aclweb.org/anthology/P18-1254) | 08/31/2018 | GS 856 |
