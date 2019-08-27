@@ -1,7 +1,7 @@
 # Reading Schedule for Fall 2019
 
-| Date        | Presenter | Paper | Slides (optional) | Supplementary Materials (optional)|
-|:------------|:----------|:------|:------------------|:----------------------------------|
+| Date        | Presenter | Paper | Slides | Supplementary Materials |
+|:------------|:----------|:------|:-------|:------------------------|
 | 06 Sep 2019 |
 | 13 Sep 2019 |
 | 20 Sep 2019 |
