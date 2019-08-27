@@ -1,4 +1,4 @@
-# Reading Schedule for Fall 2019
+# Reading Schedule for Spring 2019
 
 _Presenters: It will be helpful if you can do a 5 min primer of all the new terms in the paper you are presenting._
 
