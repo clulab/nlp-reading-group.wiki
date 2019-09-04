@@ -13,5 +13,5 @@
 | 01 Nov 2019 | Peter     |[Large Memory Layers with Product Keys](https://arxiv.org/abs/1907.05242) | | |
 | 08 Nov 2019 | Egoitz    |[Snorkel DryBell: A Case Study in Deploying Weak Supervision at Industrial Scale](http://delivery.acm.org/10.1145/3320000/3314036/p362-bach.pdf?ip=150.135.165.8&id=3314036&acc=OA&key=B63ACEF81C6334F5%2E987DD96F1BA4C7DE%2E4D4702B0C3E38B35%2E5945DC2EABF3343C&__acm__=1567192846_4d3124855ee1b476d1f6c766bbd3f3e5) | | |
 | 15 Nov 2019 | Becky     |[Can Neural Networks Understand Monotonicity Reasoning?](https://www.aclweb.org/anthology/W19-4804) | | |
-| 22 Nov 2019 | Fan       |[A Simple Theoretical Model of Importance for Summarization] (https://www.aclweb.org/anthology/P19-1101) | | |
+| 22 Nov 2019 | Fan       |[A Simple Theoretical Model of Importance for Summarization](https://www.aclweb.org/anthology/P19-1101) | | |
 | 06 Dec 2019 | John C    |[Mitigating Gender Bias in Natural Language Processing: Literature Review](https://www.aclweb.org/anthology/P19-1159) | | |
