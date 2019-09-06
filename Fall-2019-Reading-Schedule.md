@@ -2,7 +2,7 @@
 
 | Date        | Presenter | Paper | Slides | Supplementary Materials |
 |:------------|:----------|:------|:-------|:------------------------|
-| 06 Sep 2019 | Steven    |[Analysis Methods in Neural Language Processing: A Survey](https://www.aclweb.org/anthology/Q19-1004) | | |
+| 06 Sep 2019 | Steven    |[Analysis Methods in Neural Language Processing: A Survey](https://www.aclweb.org/anthology/Q19-1004) | | http://www.ericswallace.com/triggers ==> adversarial trigger detection for NLP |
 | 13 Sep 2019 | Mithun    |[Deep Learning for Natural Language Inference](https://www.aclweb.org/anthology/N19-5002) | | |  
 | 20 Sep 2019 | Zhengzhong|[Inferential Machine Comprehension: Answering Questions by Recursively Deducing the Evidence Chain from Text](https://www.aclweb.org/anthology/P19-1217) | | |
 | 27 Sep 2019 | Vikas     |[OpenAI GPT, BERT, GPT-2, XLnet, SpanBERT, RoBERTa, ViLBERT] | | |
