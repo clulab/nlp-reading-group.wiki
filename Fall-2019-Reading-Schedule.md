@@ -6,7 +6,7 @@
 | 13 Sep 2019 | Mithun    |[Deep Learning for Natural Language Inference](https://www.aclweb.org/anthology/N19-5002) | | |  
 | 20 Sep 2019 | Zhengzhong|[Inferential Machine Comprehension: Answering Questions by Recursively Deducing the Evidence Chain from Text](https://www.aclweb.org/anthology/P19-1217) | | |
 | 27 Sep 2019 | Vikas     |[OpenAI GPT, BERT, GPT-2, XLnet, SpanBERT, RoBERTa, ViLBERT] | | |
-| 04 Oct 2019 | Sandeep   |[Augmenting Neural Networks with First-order Logic](https://www.aclweb.org/anthology/P19-1028) | | |
+| 04 Oct 2019 | Sandeep   |[Augmenting Neural Networks with First-order Logic](https://www.aclweb.org/anthology/P19-1028) | |Implementation of the [machine comprehension model ](https://github.com/utahnlp/layer_augmentation_qa) and [natural language inference model](https://github.com/utahnlp/layer_augmentation): |
 | 11 Oct 2019 | Yiyun     |[Does Bert learn the structure](https://www.aclweb.org/anthology/P19-1356) | | |
 | 18 Oct 2019 | Zeyu      |[Multi-Hop Paragraph Retrieval for Open-Domain Question Answering](https://www.aclweb.org/anthology/P19-1222) | | | 
 | 25 Oct 2019 | Dongfang  |[Ranking-Based Autoencoder for Extreme Multi-label Classification](https://www.aclweb.org/anthology/N19-1289) | | |
