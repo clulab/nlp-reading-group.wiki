@@ -1,4 +1,4 @@
-# Reading Schedule for Spring 2020
+# Reading Schedule for Fall 2020
 
 |    | Date | Presenter    | Paper | Slides and Presentation |
 |:---|:-----|:------------|:------|:------------------------|
