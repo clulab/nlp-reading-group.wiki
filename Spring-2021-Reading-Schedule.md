@@ -11,7 +11,7 @@
 | 3 | 03/25 | Marsha |[Extracting Implicitly Asserted Propositions in Argumentation](https://www.aclweb.org/anthology/2020.emnlp-main.2/) | |
 | 15 | 04/01 | Peter L | [On the Dangers of Stochastic Parrots:Can Language Models Be Too Big?](https://faculty.washington.edu/ebender/papers/Stochastic_Parrots.pdf)  | |
 | 12 | 04/08 | Fan |[Language Models as Knowledge Bases?](https://arxiv.org/pdf/1909.01066.pdf) | |
-| 8 | Apr.15 | Zheng | [ExpBERT: Representation Engineering with Natural Language Explanations](<https://www.aclweb.org/anthology/2020.acl-main.190/>) | |
+| 8 | 04/15 | Zheng | [ExpBERT: Representation Engineering with Natural Language Explanations](<https://www.aclweb.org/anthology/2020.acl-main.190/>) | |
 | 11 | 04/22 | Hoang | [A review on neural network question answering systems](https://pdfs.semanticscholar.org/e33d/8103bb5c1811fe19cc76bb1259b0ed137961.pdf)  | |
 | 5  | 04/29| George |[Questionable Answers in Question Answering Research: Reproducibility and Variability of Published Results](https://www.mitpressjournals.org/doi/pdf/10.1162/tacl_a_00018) | |
 
