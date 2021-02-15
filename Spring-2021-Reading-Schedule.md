@@ -5,8 +5,8 @@
 | 16 | 02/04 | Yiyun   |[Improving Disentangled Text Representation Learning with Information-Theoretic Guidance](https://www.aclweb.org/anthology/2020.acl-main.673/)| |
 | 10 | 02/11 | Jiacheng    |[Learning Dialog Policies from Weak Demonstrations](https://arxiv.org/abs/2004.11054) | |
 | 9| 02/18| Zhengzhong | [Underspecification Presents Challenges for Credibility in Modern Machine Learning](https://arxiv.org/pdf/2011.03395.pdf) | |
-| 6 | 03/04 | Andrew | [An Empirical Investigation of Statistical Significance in NLP](https://www.aclweb.org/anthology/D12-1091.pdf) | |
-| 7 | 03/11 | Mithun | [WELL-READ STUDENTS LEARN BETTER: ON THE IMPORTANCE OF PRE-TRAINING COMPACT MODELS](https://arxiv.org/pdf/1908.08962.pdf) | |
+| 7 | 03/04 | Mithun | [WELL-READ STUDENTS LEARN BETTER: ON THE IMPORTANCE OF PRE-TRAINING COMPACT MODELS](https://arxiv.org/pdf/1908.08962.pdf) | |
+| 6 | 03/11 | Andrew | [An Empirical Investigation of Statistical Significance in NLP](https://www.aclweb.org/anthology/D12-1091.pdf) | |
 | 4 | 03/18 | Mihai | [Back to the Future: Unsupervised Backprop-based Decoding for Counterfactual and Abductive Commonsense Reasoning](https://arxiv.org/pdf/2010.05906.pdf)  | |
 | 3 | 03/25 | Marsha |[Extracting Implicitly Asserted Propositions in Argumentation](https://www.aclweb.org/anthology/2020.emnlp-main.2/) | |
 | 15 | 04/01 | Peter L | [On the Dangers of Stochastic Parrots:Can Language Models Be Too Big?](https://faculty.washington.edu/ebender/papers/Stochastic_Parrots.pdf)  | |
