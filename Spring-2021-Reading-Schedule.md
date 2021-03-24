@@ -8,7 +8,7 @@
 | 7 | 03/04 | Mithun | [WELL-READ STUDENTS LEARN BETTER: ON THE IMPORTANCE OF PRE-TRAINING COMPACT MODELS](https://arxiv.org/pdf/1908.08962.pdf) | |
 | 6 | 03/11 | Andrew | [An Empirical Investigation of Statistical Significance in NLP](https://www.aclweb.org/anthology/D12-1091.pdf) | |
 | 4 | 03/18 | Mihai | [Back to the Future: Unsupervised Backprop-based Decoding for Counterfactual and Abductive Commonsense Reasoning](https://arxiv.org/pdf/2010.05906.pdf)  | |
-| 3 | 03/25 | Marsha |[Extracting Implicitly Asserted Propositions in Argumentation](https://www.aclweb.org/anthology/2020.emnlp-main.2/) | |
+| 3 | 03/25 | Masha |[Extracting Implicitly Asserted Propositions in Argumentation](https://www.aclweb.org/anthology/2020.emnlp-main.2/) | |
 | 15 | 04/01 | Peter L | [On the Dangers of Stochastic Parrots:Can Language Models Be Too Big?](https://faculty.washington.edu/ebender/papers/Stochastic_Parrots.pdf)  | |
 | 12 | 04/08 | Fan |[Language Models as Knowledge Bases?](https://arxiv.org/pdf/1909.01066.pdf) | |
 | 8 | 04/15 | Zheng | [ExpBERT: Representation Engineering with Natural Language Explanations](<https://www.aclweb.org/anthology/2020.acl-main.190/>) | |
