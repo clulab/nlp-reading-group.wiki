@@ -1,4 +1,4 @@
-# Reading Schedule for Spring 2021
+# Reading Schedule for Fall 2021
 
 | Order   | Date | Presenter    | Paper | Slides and Presentation |
 |:---|:-----|:------------|:------|:------------------------|
