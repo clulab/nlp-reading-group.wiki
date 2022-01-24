@@ -2,7 +2,7 @@
 
 | Date        | Presenter   | Paper | Slides and Presentation |
 |:------------|:------------|:------|:------------------------|
-| 31-Jan-2022 | | | |
+| 31-Jan-2022 | Zheng | [Debugging Tests for Model Explanations](https://arxiv.org/pdf/2011.05429.pdf) | |
 | 07-Feb-2022 | | | |
 | 14-Feb-2022 | | | |
 | 21-Feb-2022 | | | |
