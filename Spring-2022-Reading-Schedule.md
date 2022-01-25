@@ -13,4 +13,4 @@
 | 04-Apr-2022 | Masha | [How Did This Get Funded?! Automatically Identifying Quirky Scientific Achievements](https://arxiv.org/abs/2106.03048) | |
 | 11-Apr-2022 | Xin | [NeuroLogic Decoding: (Un)supervised Neural Text Generation with Predicate Logic Constraints](https://aclanthology.org/2021.naacl-main.339.pdf) | |
 | 25-Apr-2022 | Bulut | [Bidimensional Leaderboards: Generate and Evaluate Language Hand in Hand](https://arxiv.org/abs/2112.04139) | |
-| 02-May-2022 | Sandeep | [https://openreview.net/forum?id=0DcZxeWfOPt](https://openreview.net/forum?id=0DcZxeWfOPt) | |
+| 02-May-2022 | Sandeep | [Fast Model Editing at Scale](https://openreview.net/forum?id=0DcZxeWfOPt) | |
