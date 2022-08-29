@@ -13,4 +13,4 @@
 | 9   | 10/28   | Haris      | [Problems with Cosine as a Measure of Embedding Similarity for High Frequency Words](https://aclanthology.org/2022.acl-short.45/)  | |
 | 10  | 11/04   | Dharma     | [Neurosymbolic AI: The 3rd Wave](https://arxiv.org/pdf/2012.05876.pdf) | |
 | 11  | 11/18   | Bulut      | [How does the pre-training objective affect what large language models learn about linguistic properties?](https://aclanthology.org/2022.acl-short.16/) | |
-| 12  | 12/02   | Sushma     | [Contrastive Information Extraction with Generative Transformer](https://www.researchgate.net/profile/Ningyu-Zhang-5/publication/354594748_Contrastive_Information_Extraction_With_Generative_Transformer/links/626008b3ee24725b3eb87b36/Contrastive-Information-Extraction-With-Generative-Transformer.pdf) | |
+| 12  | 12/02   | Enfa       | [Contrastive Information Extraction with Generative Transformer](https://www.researchgate.net/profile/Ningyu-Zhang-5/publication/354594748_Contrastive_Information_Extraction_With_Generative_Transformer/links/626008b3ee24725b3eb87b36/Contrastive-Information-Extraction-With-Generative-Transformer.pdf) | |
