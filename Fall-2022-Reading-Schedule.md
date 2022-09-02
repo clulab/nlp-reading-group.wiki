@@ -1,5 +1,7 @@
 # Reading Schedule for Fall 2022
 
+Note: we are meeting Fridays at 3PM AZ time this semester.
+
 | Order   | Date | Presenter    | Paper | Slides and Presentation |
 |:---|:-----|:------------|:------|:------------------------|
 | 1   | 09/02   | Daniel     | [Neural Extractive Search](https://aclanthology.org/2021.acl-demo.25.pdf)| |
