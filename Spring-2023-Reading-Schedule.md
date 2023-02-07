@@ -5,8 +5,8 @@
 | 26-Jan-2023 | Enfa | [The “Problem” of Human Label Variation: On Ground Truth in Data, Modeling and Evaluation](https://arxiv.org/pdf/2211.02570.pdf) | |
 | 02-Feb-2023 | Rachel | [Generate, Annotate, and Learn: NLP with Synthetic Text](https://arxiv.org/pdf/2106.06168.pdf) | |
 | 09-Feb-2023 | Sadaf | [Training language models to follow instructions with human feedback](https://arxiv.org/pdf/2203.02155.pdf) | |
-| 16-Feb-2023 | Haris | [ProoFVer: Natural Logic Theorem Proving for Fact Verification](https://arxiv.org/pdf/2108.11357.pdf) | |
-| 23-Feb-2023 | Mihai | [SQUIRE: A Sequence-to-sequence Framework for Multi-hop Knowledge Graph Reasoning](https://arxiv.org/pdf/2201.06206.pdf) | |
+| 16-Feb-2023 | Mihai | [SQUIRE: A Sequence-to-sequence Framework for Multi-hop Knowledge Graph Reasoning](https://arxiv.org/pdf/2201.06206.pdf) | |
+| 23-Feb-2023 | Haris | [ProoFVer: Natural Logic Theorem Proving for Fact Verification](https://arxiv.org/pdf/2108.11357.pdf) | |
 | 02-Mar-2023 | Haris | [LOPS: Learning Order Inspired Pseudo-Label Selection for Weakly Supervised Text Classification](https://arxiv.org/pdf/2205.12528.pdf) | |
 | 16-Mar-2023 | Anna | [Low Anisotropy Sense Retrofitting (LASeR) : Towards Isotropic and Sense Enriched Representations](https://aclanthology.org/2021.deelio-1.9.pdf) | |
 | 23-Mar-2023 | Sushma | [Reasoning Like Program Executors](https://arxiv.org/pdf/2201.11473.pdf) | |
