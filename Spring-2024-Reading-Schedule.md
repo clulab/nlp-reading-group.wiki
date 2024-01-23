@@ -3,8 +3,8 @@
 | Date        | Presenter   | Paper | Slides and Presentation |
 |:------------|:------------|:------|:------------------------|
 | 01-26-2024 | Mohammad | [Symbolic Knowledge Distillation: from General Language Models to Commonsense Models](https://aclanthology.org/2022.naacl-main.341/) | |
-| 02-02-2024 | Eduardo | [Tomayto, Tomahto. Beyond Token-level Answer Equivalence for Question Answering Evaluation](https://aclanthology.org/2022.emnlp-main.20/) | |
-| 02-09-2024 | Zijie | [Language Models can be Logical Solvers](https://arxiv.org/abs/2311.06158) | |
+| 02-02-2024 | Zijie | [Language Models can be Logical Solvers](https://arxiv.org/abs/2311.06158) | |
+| 02-09-2024 | Eduardo | [Tomayto, Tomahto. Beyond Token-level Answer Equivalence for Question Answering Evaluation](https://aclanthology.org/2022.emnlp-main.20/) | |
 | 02-16-2024 | Mayank | [Mamba: Linear-Time Sequence Modeling with Selective State Spaces](https://arxiv.org/abs/2312.00752) | |
 | 02-23-2024 | Asiful | [1) Commonsense Knowledge Transfer for Pre-trained Language Models](https://arxiv.org/abs/2306.02388) [2) Pre-training Text-to-Text Transformers for Concept-centric Common Sense](https://openreview.net/forum?id=3k20LAiHYL2) | |
 | 03-01-2024 | Abhi | [Can Language Models Laugh at YouTube Short-form Videos?](https://arxiv.org/pdf/2310.14159.pdf)  | |
