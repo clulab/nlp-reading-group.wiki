@@ -13,6 +13,6 @@
 | 03-29-2024 | Rey | [Getting MoRE out of Mixture of Language Model Reasoning Experts](https://aclanthology.org/2023.findings-emnlp.552.pdf) | |
 | 04-05-2024 | Haris | [1) Direct Preference Optimization: Your Language Model is Secretly a Reward Model](https://arxiv.org/abs/2305.18290) [2) Kahneman-Tversky Optimization (Technical Report)](https://github.com/ContextualAI/HALOs/blob/main/assets/report.pdf) | |
 | 04-12-2024 | Robert | [Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks](https://proceedings.neurips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html) | |
-| 04-19-2024 | Mithün | [Theory of Mind for Multi-Agent Collaboration via Large Language Models](https://arxiv.org/pdf/2310.10701.pdf) | |
+| 04-19-2024 | Mithün | [Theory of Mind for Multi-Agent Collaboration via Large Language Models](https://aclanthology.org/2023.emnlp-main.13/) | |
 | 04-26-2024 | Fahmida | [1) UNcommonsense Reasoning: Abductive Reasoning about Uncommon Situations](https://arxiv.org/abs/2311.08469) [2) In Search of the Long-Tail: Systematic Generation of Long-Tail Knowledge via Logical Rule Guided Search](https://arxiv.org/abs/2311.07237) | |
 | 05-03 | Mihai | [Visual Programming: Compositional visual reasoning without training](https://arxiv.org/abs/2211.11559) | |
