@@ -10,8 +10,7 @@
 in large language models](https://aclanthology.org/2023.emnlp-main.306.pdf) | |
 | 11-Oct-2024 | Ming | [Building Cooperative Embodied Agents with LLMs](https://arxiv.org/pdf/2307.02485) | |
 | 18-Oct-2024 | Harshita | [STaR: Self-Taught Reasoner Bootstrapping Reasoning with Reasoning](https://dl.acm.org/doi/10.5555/3600270.3601396) | |
-| 25-Oct-2024 | Mohammad | [SOTOPIA: Interactive Evaluation
-for Social Intelligence in Language Agents](https://arxiv.org/pdf/2310.11667) | |
+| 25-Oct-2024 | Mohammad | [SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents](https://arxiv.org/pdf/2310.11667) | |
 | 01-Nov-2024 | Mayank | [KAN: Kolmogorov-Arnold Networks](https://arxiv.org/abs/2404.19756) | |
 | 08-Nov-2024 | Matthew | [Silent Signals, Loud Impact: LLMs for Word-Sense Disambiguation of Coded Dog Whistles](https://arxiv.org/abs/2406.06840) | |
 | 15-Nov-2024 | Fahmida | [Cognitive Bias in Decision-Making with LLMs](https://arxiv.org/pdf/2403.00811) | |
