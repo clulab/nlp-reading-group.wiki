@@ -3,7 +3,9 @@
 | Date        | Presenter   | Paper | Slides and Presentation |
 |:------------|:------------|:------|:------------------------|
 | 06-Sep-2024 | Megh | [Mission: Impossible Language Models](https://arxiv.org/abs/2401.06416) | |
-| 13-Sep-2024 | Robert <!--<del>Mihai</del>--> | [RAIN: Your Language Models Can Align Themselves without Finetuning](https://arxiv.org/abs/2309.07124) | |
+| 13-Sep-2024 | Robert <!--<del>Mihai</del>--> | [RAIN: Your Language Models Can Align Themselves without Finetuning](https://arxiv.org/abs/2309.07124) | 
+[RAIN.pdf](https://github.com/user-attachments/files/16999844/Reading.Group.pdf)
+|
 | 20-Sep-2024 | Abhi | [What does the Knowledge Neuron Thesis Have to do with Knowledge?](https://openreview.net/forum?id=2HJRwwbV3G) | |
 | 27-Sep-2024 | Reza | [Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models](https://arxiv.org/abs/2310.06117) <br><br> [Large Language Models as Analogical Reasoners]( https://arxiv.org/pdf/2310.01714)| |
 | 04-Oct-2024 | Asiful | [Prompting is not a substitute for probability measurements in large language models](https://aclanthology.org/2023.emnlp-main.306.pdf) | |
