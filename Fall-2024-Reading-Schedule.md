@@ -6,8 +6,8 @@
 | 13-Sep-2024 | Robert <!--<del>Mihai</del>--> | [RAIN: Your Language Models Can Align Themselves without Finetuning](https://arxiv.org/abs/2309.07124) |[RAIN.pdf](https://github.com/user-attachments/files/16999844/Reading.Group.pdf)|
 | 20-Sep-2024 | Abhi | [What does the Knowledge Neuron Thesis Have to do with Knowledge?](https://openreview.net/forum?id=2HJRwwbV3G) | |
 | 27-Sep-2024 | Reza | [Take a Step Back: Evoking Reasoning via Abstraction in Large Language Models](https://arxiv.org/abs/2310.06117) <br><br> [Large Language Models as Analogical Reasoners]( https://arxiv.org/pdf/2310.01714)| |
-| 04-Oct-2024 | Asiful | [Prompting is not a substitute for probability measurements in large language models](https://aclanthology.org/2023.emnlp-main.306.pdf) |[Slides](https://github.com/user-attachments/files/17264577/Prompting.is.not.a.substitute.for.probability.measurements.in.large.language.models_Slide.pdf)|
-| 11-Oct-2024 | Ming | [Building Cooperative Embodied Agents Modularly with LLMs](https://arxiv.org/pdf/2307.02485) | |
+| 04-Oct-2024 | Asiful | [Prompting is not a substitute for probability measurements in large language models](https://aclanthology.org/2023.emnlp-main.306.pdf) |[Prompting is not a substitute for probability measurements in large language models_Slide.pdf](https://github.com/user-attachments/files/17264577/Prompting.is.not.a.substitute.for.probability.measurements.in.large.language.models_Slide.pdf)|
+| 11-Oct-2024 | Ming | [Building Cooperative Embodied Agents Modularly with LLMs](https://arxiv.org/pdf/2307.02485) |[Building Cooperative Embodied Agents Modularly with Large Language Models.pptx](https://github.com/user-attachments/files/17347655/Building.Cooperative.Embodied.Agents.Modularly.with.Large.Language.Models.pptx)|
 | 18-Oct-2024 | Harshita | [STaR: Self-Taught Reasoner Bootstrapping Reasoning with Reasoning](https://dl.acm.org/doi/10.5555/3600270.3601396) | |
 | 25-Oct-2024 | Mohammad | [SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents](https://arxiv.org/pdf/2310.11667) | |
 | 01-Nov-2024 | Mayank | [KAN: Kolmogorov-Arnold Networks](https://arxiv.org/abs/2404.19756) | |
