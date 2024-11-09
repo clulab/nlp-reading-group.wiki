@@ -11,7 +11,7 @@
 | 18-Oct-2024 | Harshita | [STaR: Self-Taught Reasoner Bootstrapping Reasoning with Reasoning](https://dl.acm.org/doi/10.5555/3600270.3601396) |[STaR: Self-Taught-Reasoner.pdf](https://github.com/user-attachments/files/17441218/STaR_.Self-Taught-Reasoner.pdf)|
 | 25-Oct-2024 | Mohammad | [SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents](https://arxiv.org/pdf/2310.11667) | |
 | 01-Nov-2024 | Mayank | [KAN: Kolmogorov-Arnold Networks](https://arxiv.org/abs/2404.19756) |[KANs-Mayank.pdf](https://github.com/user-attachments/files/17604589/KANs-Mayank.pdf)|
-| 08-Nov-2024 | Matthew | [Silent Signals, Loud Impact: LLMs for Word-Sense Disambiguation of Coded Dog Whistles](https://arxiv.org/abs/2406.06840) | |
+| 08-Nov-2024 | Matthew | [Silent Signals, Loud Impact: LLMs for Word-Sense Disambiguation of Coded Dog Whistles](https://arxiv.org/abs/2406.06840) |[LLMs for Word-Sense Disambiguation of Coded Dog Whistles.pdf](https://github.com/user-attachments/files/17685381/LLMs.for.Word-Sense.Disambiguation.of.Coded.Dog.Whistles.pdf)|
 | 15-Nov-2024 | Fahmida | [Cognitive Bias in Decision-Making with LLMs](https://arxiv.org/pdf/2403.00811) | |
 | 22-Nov-2024 | Razvan | [Better & Faster Large Language Models via Multi-token Prediction](https://arxiv.org/abs/2404.19737) | |
 | 06-Dec-2024 | Haris | [MiniCPM: Unveiling the Potential of Small Language Models with Scalable Training Strategies](https://arxiv.org/abs/2404.06395) | |
