@@ -1,4 +1,4 @@
-# Reading Schedule for Fall 2024
+# Reading Schedule for Spring 2025
 
 | Date        | Presenter   | Paper(s) | Slides and Presentation |
 |:------------|:------------|:------|:------------------------|
