@@ -3,8 +3,8 @@
 | Date        | Paper Presenter   | Paper(s) | Slides and Presentation |  | UA Faculty / Student Research Presenter |
 |:------------|:------------|:---------|:------------------------|:-|:-------------------------------------|
 | 24-Jan-2025 | Haris | [Order-Independence Without Fine Tuning](https://arxiv.org/pdf/2406.06581) | | | [Dr. Kwang-Sung Jun](https://www.cs.arizona.edu/person/kwang-sung-jun) |
-| 31-Jan-2025 | Thang | [Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models](https://arxiv.org/abs/2310.04406) | | | [Dr. Travis Wheeler](https://profiles.arizona.edu/person/twheeler)|
-| 07-Feb-2025 | Mayank | [rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking](https://arxiv.org/abs/2501.04519) | | | |
+| 31-Jan-2025 | Thang | [Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models](https://arxiv.org/abs/2310.04406) | | | |
+| 07-Feb-2025 | Mayank | [rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking](https://arxiv.org/abs/2501.04519) | | | [Dr. Travis Wheeler](https://profiles.arizona.edu/person/twheeler)|
 | 14-Feb-2025 | Aunabil | [Procedural Knowledge in Pretraining Drives Reasoning in Large Language Models](https://arxiv.org/abs/2411.12580) | | | |
 | 21-Feb-2025 | Tuan | [Efficiently Learning at Test-Time: Active Fine-Tuning of LLMs](https://arxiv.org/abs/2410.08020) | | | |
 | 28-Feb-2025 | Thang | [When is Tree Search Useful for LLM Planning? It Depends on the Discriminator](https://arxiv.org/abs/2402.10890) | | | |
