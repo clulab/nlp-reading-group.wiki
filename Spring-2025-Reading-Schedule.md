@@ -1,9 +1,9 @@
 # Reading Schedule for Spring 2025
 
-| Date        | Paper Presenter   | Paper(s) | Slides and Presentation |  | UA Faculty / Student Research Presenter |
+| Date        | Paper Presenter   | Paper(s) | Slides / Presentation |  | UA Faculty / Student Research Presenter |
 |:------------|:------------|:---------|:------------------------|:-|:-------------------------------------|
 | 24-Jan-2025 | Haris | [Order-Independence Without Fine Tuning](https://arxiv.org/pdf/2406.06581) | | | [Dr. Kwang-Sung Jun](https://www.cs.arizona.edu/person/kwang-sung-jun) |
-| 31-Jan-2025 | Thang | [Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models](https://arxiv.org/abs/2310.04406) | | | |
+| 31-Jan-2025 | Thang | [Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models](https://arxiv.org/abs/2310.04406) | [Google Slides](https://docs.google.com/presentation/d/1ZhAoKEXCeZPoIt2pILBmG79RnrzQU1wl17Kk-TIo6Jk/edit?usp=sharing) | | |
 | 07-Feb-2025 | Mayank | [rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking](https://arxiv.org/abs/2501.04519) | | | [Dr. Travis Wheeler](https://profiles.arizona.edu/person/twheeler)|
 | 14-Feb-2025 | Aunabil | [Procedural Knowledge in Pretraining Drives Reasoning in Large Language Models](https://arxiv.org/abs/2411.12580) | | | |
 | 21-Feb-2025 | Tuan | [Efficiently Learning at Test-Time: Active Fine-Tuning of LLMs](https://arxiv.org/abs/2410.08020) | | | |
