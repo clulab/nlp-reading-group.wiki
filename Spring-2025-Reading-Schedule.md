@@ -5,7 +5,7 @@
 | 24-Jan-2025 | Haris | [Order-Independence Without Fine Tuning](https://arxiv.org/pdf/2406.06581) | | | [Dr. Kwang-Sung Jun](https://www.cs.arizona.edu/person/kwang-sung-jun) |
 | 31-Jan-2025 | Thang | [Language Agent Tree Search Unifies Reasoning Acting and Planning in Language Models](https://arxiv.org/abs/2310.04406) | [Google Slides](https://docs.google.com/presentation/d/1ZhAoKEXCeZPoIt2pILBmG79RnrzQU1wl17Kk-TIo6Jk/edit?usp=sharing) | | |
 | 07-Feb-2025 | Mayank | [rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking](https://arxiv.org/abs/2501.04519) | | | [Dr. Travis Wheeler](https://profiles.arizona.edu/person/twheeler)|
-| 14-Feb-2025 | Aunabil | [Procedural Knowledge in Pretraining Drives Reasoning in Large Language Models](https://arxiv.org/abs/2411.12580) | | | |
+| 14-Feb-2025 | Aunabil | [Procedural Knowledge in Pretraining Drives Reasoning in Large Language Models](https://arxiv.org/abs/2411.12580) | | | [Dr. Claire McWhite](https://mcb.arizona.edu/person/claire-mcwhite)|
 | 21-Feb-2025 | Tuan | [Efficiently Learning at Test-Time: Active Fine-Tuning of LLMs](https://arxiv.org/abs/2410.08020) | | | |
 | 28-Feb-2025 | Thang | [When is Tree Search Useful for LLM Planning? It Depends on the Discriminator](https://arxiv.org/abs/2402.10890) | | | |
 | 07-Mar-2025 | Vowe | [When to Speak, When to Abstain: Contrastive Decoding with Abstention](https://arxiv.org/abs/2412.12527) | | | |
