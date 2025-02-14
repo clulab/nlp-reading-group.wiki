@@ -7,7 +7,7 @@
 | 07-Feb-2025 | Mayank | [rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking](https://arxiv.org/abs/2501.04519) | | | [Dr. Travis Wheeler](https://profiles.arizona.edu/person/twheeler)|
 | 14-Feb-2025 | Aunabil | [Procedural Knowledge in Pretraining Drives Reasoning in Large Language Models](https://arxiv.org/abs/2411.12580) | | | [Dr. Claire McWhite](https://mcb.arizona.edu/person/claire-mcwhite)|
 | 21-Feb-2025 | Tuan | [Efficiently Learning at Test-Time: Active Fine-Tuning of LLMs](https://arxiv.org/abs/2410.08020) | | | |
-| 28-Feb-2025 | Thang | [When is Tree Search Useful for LLM Planning? It Depends on the Discriminator](https://arxiv.org/abs/2402.10890) | | | |
+| 28-Feb-2025 | Thang | [When is Tree Search Useful for LLM Planning? It Depends on the Discriminator](https://arxiv.org/abs/2402.10890) | | | [Dr. Mihai Surdeanu](https://www.cs.arizona.edu/person/mihai-surdeanu)|
 | 07-Mar-2025 | Kapilan | [Stream of Search (SoS): Learning to Search in Language](https://openreview.net/pdf?id=2cop2jmQVL) <br><br> [V-STaR: Training Verifiers for Self-Taught Reasoners](https://arxiv.org/pdf/2402.06457) | | |
 | 14-Mar-2025 | N/A | Spring Recess - no classes | | | N/A |
 | 21-Mar-2025 | Portia | [Prompts have evil twins](https://aclanthology.org/2024.emnlp-main.4.pdf) | | | |
