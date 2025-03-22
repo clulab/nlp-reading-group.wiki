@@ -11,8 +11,8 @@
 | 07-Mar-2025 | Kapilan | [Stream of Search (SoS): Learning to Search in Language](https://openreview.net/pdf?id=2cop2jmQVL) <br><br> [V-STaR: Training Verifiers for Self-Taught Reasoners](https://arxiv.org/pdf/2402.06457) | | |
 | 14-Mar-2025 | N/A | Spring Recess - no classes | | | N/A |
 | 21-Mar-2025 | Portia | [Prompts have evil twins](https://aclanthology.org/2024.emnlp-main.4.pdf) | | | |
-| 28-Mar-2025 | Asiful | [Token Turing Machines](https://openaccess.thecvf.com/content/CVPR2023/html/Ryoo_Token_Turing_Machines_CVPR_2023_paper.html) | | | | 
-| 04-April-2025 | Zijie | [To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning](https://arxiv.org/pdf/2409.12183) | | | |
+| 28-Mar-2025 | Asiful | [Token Turing Machines](https://openaccess.thecvf.com/content/CVPR2023/html/Ryoo_Token_Turing_Machines_CVPR_2023_paper.html) | | | [Minglai Yang](https://ymingl.com/)| 
+| 04-April-2025 | Zijie | [To CoT or not to CoT? Chain-of-thought helps mainly on math and symbolic reasoning](https://arxiv.org/pdf/2409.12183) | | | [Mayank Singh](https://cs.arizona.edu/person/mayank-singh)|
 | 11-April-2025 | Rey | [Byte Latent Transformer: Patches Scale Better Than Tokens](https://arxiv.org/pdf/2412.09871) | | | |
 | 18-April-2025 | Harshita | [Learning to Retrieve Iteratively for In-Context Learning](https://aclanthology.org/2024.emnlp-main.406.pdf) | | |
 | 25-April-2025 | Jacob | [Towards Monosemanticity: Decomposing Language Models With Dictionary Learning](https://transformer-circuits.pub/2023/monosemantic-features) | | |
