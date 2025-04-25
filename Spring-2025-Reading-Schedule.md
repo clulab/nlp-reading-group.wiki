@@ -16,4 +16,4 @@
 | 11-April-2025 | Rey | [Byte Latent Transformer: Patches Scale Better Than Tokens](https://arxiv.org/pdf/2412.09871) | | | | |
 | 18-April-2025 | Harshita | [Learning to Retrieve Iteratively for In-Context Learning](https://aclanthology.org/2024.emnlp-main.406.pdf) | | | |
 | 25-April-2025 | Jacob | [Towards Monosemanticity: Decomposing Language Models With Dictionary Learning](https://transformer-circuits.pub/2023/monosemantic-features) | | |
-| 02-May-2025 | Vowe | [When to Speak, When to Abstain: Contrastive Decoding with Abstention](https://arxiv.org/abs/2412.12527) | | | | |
+| 02-May-2025 | Vovwe | [When to Speak, When to Abstain: Contrastive Decoding with Abstention](https://arxiv.org/abs/2412.12527) | | | | |
