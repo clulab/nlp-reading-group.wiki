@@ -1,6 +1,6 @@
 # Reading Schedule for Fall 2025
 
-| Date        | Paper Presenter   | Paper(s) | Slides / Presentation | Zoom Recording |  | UA Faculty / Student Research Presenter |
+| Date        | Paper Presenter   | Paper(s) | Slides / Presentation | Zoom Recording |  | Who proposed it |
 |:------------|:------------|:---------|:------------------------|:-|:-------------|:-------------------------------------|
 | 05-Sept-2025 | Kwang-Sung | [Alignment as Distribution Learning: Your Preference Model is Explicitly a Language Model](https://arxiv.org/pdf/2506.01523) | | || [Dr. Mihai Surdeanu](https://www.cs.arizona.edu/person/mihai-surdeanu) |
 | 12-Sept-2025 | Jacob | [AdaEdit: Advancing Continuous Knowledge Editing For Large Language Models](https://aclanthology.org/2025.acl-long.208/) | | | | [Dr. Eduardo Blanco](https://www.cs.arizona.edu/person/eduardo-blanco) |
