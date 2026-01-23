@@ -7,8 +7,8 @@
 | Date | Title | Presenter | Slides |
 | :---: | ----- | ----- | ----- |
 | 23-Jan | [Connecting the Knowledge Dots: Retrieval-augmented Knowledge Connection for Commonsense Reasoning \- ACL Anthology](https://aclanthology.org/2025.emnlp-main.1203/) | [Hojae Lee](https://www.leehojae.kr/) |  |
-| 30-Jan | [GraphMERT: Efficient and Scalable Distillation of Reliable Knowledge Graphs from Unstructured Data](https://arxiv.org/abs/2510.09580) | [Enfa Fane](https://beingenfa.com/) |  |
-| 6-Feb | [Augmenting Neural Networks with First-order Logic](https://arxiv.org/abs/1906.06298) | [Juliete Rossie](https://scholar.google.com/citations?user=21nPBREAAAAJ&hl=en) |  |
+| 30-Jan | [Augmenting Neural Networks with First-order Logic](https://arxiv.org/abs/1906.06298) | [Juliete Rossie](https://scholar.google.com/citations?user=21nPBREAAAAJ&hl=en) |  |
+| 6-Feb | [GraphMERT: Efficient and Scalable Distillation of Reliable Knowledge Graphs from Unstructured Data](https://arxiv.org/abs/2510.09580) | [Enfa Fane](https://beingenfa.com/) |  |
 | 13-Feb | [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://openreview.net/pdf?id=RQm2KQTM5r) | [Mayank Singh](https://mayanks43.github.io/) |  |
 | 20-Feb | [SimMerge: Learning to Select Merge Operators from Similarity Signals](https://arxiv.org/abs/2601.09473) | [Reza (Rey) Sanayei](https://rsanayei.github.io/) |  |
 | 27-Feb | [Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding](https://arxiv.org/abs/2406.15481) | Caroline Hyland |  |
