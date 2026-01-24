@@ -6,7 +6,7 @@
 
 | Date | Title | Presenter | Slides |
 | :---: | ----- | ----- | ----- |
-| 23-Jan | [Connecting the Knowledge Dots: Retrieval-augmented Knowledge Connection for Commonsense Reasoning \- ACL Anthology](https://aclanthology.org/2025.emnlp-main.1203/) | [Hojae Lee](https://www.leehojae.kr/) |  |
+| 23-Jan | [Connecting the Knowledge Dots: Retrieval-augmented Knowledge Connection for Commonsense Reasoning \- ACL Anthology](https://aclanthology.org/2025.emnlp-main.1203/) | [Hojae Lee](https://www.leehojae.kr/) | [zoom recording](https://arizona.zoom.us/rec/share/rPCCdeO7OqsL02ISj1xTG_z8-uuLhM5tUXyfz47CKTGtKi4M-VQPrfgVYbfHwnWA.d8MKQno3muj96BJE?startTime=1769202267000) |
 | 30-Jan | [Augmenting Neural Networks with First-order Logic](https://arxiv.org/abs/1906.06298) | [Juliete Rossie](https://scholar.google.com/citations?user=21nPBREAAAAJ&hl=en) |  |
 | 6-Feb | [GraphMERT: Efficient and Scalable Distillation of Reliable Knowledge Graphs from Unstructured Data](https://arxiv.org/abs/2510.09580) | [Enfa Fane](https://beingenfa.com/) |  |
 | 13-Feb | [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://openreview.net/pdf?id=RQm2KQTM5r) | [Mayank Singh](https://mayanks43.github.io/) |  |
