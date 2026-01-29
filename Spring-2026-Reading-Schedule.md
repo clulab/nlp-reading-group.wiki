@@ -6,15 +6,15 @@
 
 | Date | Title | Presenter | Slides |
 | :---: | ----- | ----- | ----- |
-| 23‑Jan | [Connecting the Knowledge Dots: Retrieval-augmented Knowledge Connection for Commonsense Reasoning \- ACL Anthology](https://aclanthology.org/2025.emnlp-main.1203/) | [Hojae Lee](https://www.leehojae.kr/) | [zoom recording](https://arizona.zoom.us/rec/share/rPCCdeO7OqsL02ISj1xTG_z8-uuLhM5tUXyfz47CKTGtKi4M-VQPrfgVYbfHwnWA.d8MKQno3muj96BJE?startTime=1769202267000) |
-| 30‑Jan | [Augmenting Neural Networks with First-order Logic](https://arxiv.org/abs/1906.06298) | [Juliete Rossie](https://scholar.google.com/citations?user=21nPBREAAAAJ&hl=en) |  |
-| 6‑Feb | [GraphMERT: Efficient and Scalable Distillation of Reliable Knowledge Graphs from Unstructured Data](https://arxiv.org/abs/2510.09580) | [Enfa Fane](https://beingenfa.com/) |  |
+| 23‑Jan | [Connecting the Knowledge Dots: Retrieval-augmented Knowledge Connection for Commonsense Reasoning](https://aclanthology.org/2025.emnlp-main.1203/) | [Hojae Lee](https://www.leehojae.kr/) | [zoom recording](https://arizona.zoom.us/rec/share/rPCCdeO7OqsL02ISj1xTG_z8-uuLhM5tUXyfz47CKTGtKi4M-VQPrfgVYbfHwnWA.d8MKQno3muj96BJE?startTime=1769202267000) |
+| 30‑Jan | [Augmenting Neural Networks with First-order Logic](https://aclanthology.org/P19-1028/) | [Juliete Rossie](https://scholar.google.com/citations?user=21nPBREAAAAJ&hl=en) |  |
+| 6‑Feb | [GraphMERT: Efficient and Scalable Distillation of Reliable Knowledge Graphs from Unstructured Data](https://openreview.net/forum?id=tnXSdDhvqc) | [Enfa Fane](https://beingenfa.com/) |  |
 | 13‑Feb | [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://openreview.net/pdf?id=RQm2KQTM5r) | [Mayank Singh](https://mayanks43.github.io/) |  |
 | 20‑Feb | [SimMerge: Learning to Select Merge Operators from Similarity Signals](https://arxiv.org/abs/2601.09473) | [Reza (Rey) Sanayei](https://rsanayei.github.io/) |  |
-| 27‑Feb | [Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding](https://arxiv.org/abs/2406.15481) | Caroline Hyland |  |
+| 27‑Feb | [Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding](https://aclanthology.org/2025.acl-long.657/) | Caroline Hyland |  |
 | 6‑Mar | [Network-Level Prompt and Trait Leakage in Local Research Agents](https://arxiv.org/abs/2508.20282) | [Portia Cooper](https://pcoopercoder.github.io/) |  |
-| 20‑Mar | [Nested Learning: The Illusion of Deep Learning Architectures](https://arxiv.org/abs/2512.24695) | [Md Asiful Islam](https://cs.arizona.edu/person/md-asiful-islam) |  |
-| 27‑Mar | [Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)](https://arxiv.org/pdf/2510.22954) | [Yeaeun Kwon](https://yeaeunkwon.github.io/) |  |
+| 20‑Mar | [Nested Learning: The Illusion of Deep Learning Architectures](https://neurips.cc/virtual/2025/loc/san-diego/poster/116123) | [Md Asiful Islam](https://cs.arizona.edu/person/md-asiful-islam) |  |
+| 27‑Mar | [Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)](https://neurips.cc/virtual/2025/loc/san-diego/poster/121421) | [Yeaeun Kwon](https://yeaeunkwon.github.io/) |  |
 | 3‑Apr | [Quantifying Elicitation of Latent Capabilities in Language Models](https://openreview.net/forum?id=Dkgx2pS4Ww) | [Kadir Bulut Ozler](https://www.linkedin.com/in/kbozler/) |  |
 | 10‑Apr | [Recursive Language Models](https://arxiv.org/pdf/2512.24601) | Harshita |  |
 | 17‑Apr | [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/pdf/2510.04871) | Tanishk |  |
