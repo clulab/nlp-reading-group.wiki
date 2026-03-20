@@ -13,7 +13,7 @@
 | 20‑Feb | [Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding](https://aclanthology.org/2025.acl-long.657/) | Caroline Hyland |  |
 | 27‑Feb | [SimMerge: Learning to Select Merge Operators from Similarity Signals](https://arxiv.org/abs/2601.09473) | [Reza (Rey) Sanayei](https://rsanayei.github.io/) |  |
 | 6‑Mar | [Network-Level Prompt and Trait Leakage in Local Research Agents](https://arxiv.org/abs/2508.20282) | [Portia Cooper](https://pcoopercoder.github.io/) |  |
-| 20‑Mar | [Nested Learning: The Illusion of Deep Learning Architectures](https://neurips.cc/virtual/2025/loc/san-diego/poster/116123) | [Md Asiful Islam](https://cs.arizona.edu/person/md-asiful-islam) |  |
+| 20‑Mar | <canceled> |  |
 | 27‑Mar | [Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)](https://neurips.cc/virtual/2025/loc/san-diego/poster/121421) | [Yeaeun Kwon](https://yeaeunkwon.github.io/) |  |
 | 3‑Apr | [Quantifying Elicitation of Latent Capabilities in Language Models](https://openreview.net/forum?id=Dkgx2pS4Ww) | [Kadir Bulut Ozler](https://www.linkedin.com/in/kbozler/) |  |
 | 10‑Apr | [Recursive Language Models](https://arxiv.org/pdf/2512.24601) | Harshita |  |
