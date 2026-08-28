@@ -2,19 +2,19 @@
 
 🕰️ : Fridays 02:00-03:30 PM MST 
 
-📍: [Harvill 460](https://interactivefloorplans.arizona.edu/77/0701) | [zoom](https://arizona.zoom.us/j/85177118396)
+📍: [Harvill 460](https://interactivefloorplans.arizona.edu/76) | [zoom](https://arizona.zoom.us/j/3366862561)
 
 | Date | Title | Presenter |Slides |
 | :---: | ----- | ----- | ----- |
 | 4‑Sep | [MatrAIx: Simulating the World with 8.3 Billion Persona Agents](https://arxiv.org/html/2608.04205v1) | [Ayesha Khatun] | |
 | 11‑Sep | [Inverse Scaling in Test-Time Compute](https://arxiv.org/abs/2507.14417) | [Enfa George] | |
-| 18‑Sep | [GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning](https://openreview.net/forum?id=4oo6XTL6Oj) | [Mayank Singh](https://mayanks43.github.io/) |
-| 25‑Sep | [GraphMERT: Efficient and Scalable Distillation of Reliable Knowledge Graphs from Unstructured Data](https://openreview.net/forum?id=tnXSdDhvqc) | [Enfa Fane](https://beingenfa.com/) |
-| 2‑Oct | [Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding](https://aclanthology.org/2025.acl-long.657/) | Caroline Hyland |  |
-| 9‑Oct | [SimMerge: Learning to Select Merge Operators from Similarity Signals](https://arxiv.org/abs/2601.09473) | [Reza (Rey) Sanayei](https://rsanayei.github.io/) |  |
-| 16‑Oct | [Network-Level Prompt and Trait Leakage in Local Research Agents](https://arxiv.org/abs/2508.20282) | [Portia Cooper](https://pcoopercoder.github.io/) |  |
-| 23‑Oct | _canceled_ |  |
-| 6‑Nov | [Artificial Hivemind: The Open-Ended Homogeneity of Language Models (and Beyond)](https://neurips.cc/virtual/2025/loc/san-diego/poster/121421) | [Yeaeun Kwon](https://yeaeunkwon.github.io/) |  |
-| 13‑Nov | [Quantifying Elicitation of Latent Capabilities in Language Models](https://openreview.net/forum?id=Dkgx2pS4Ww) | [Kadir Bulut Ozler](https://www.linkedin.com/in/kbozler/) |  |
-| 20‑Nov | [Recursive Language Models](https://arxiv.org/pdf/2512.24601) | Harshita |  |
-| 4‑Dec | [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/pdf/2510.04871) | Tanishk |  |
+| 18‑Sep | [Dynamic Early Exit in Reasoning Models](https://openreview.net/forum?id=NpU7ZXafRi) | [Hojae Lee] | |
+| 25‑Sep | [Context-level Language Modeling by Learning Predictive Context Embeddings](https://arxiv.org/pdf/2510.20280) | [WIlson](https://beingenfa.com/) |
+| 2‑Oct | [Discovering Lexical Gaps Using Embeddings from Multilingual LLMs](https://aclanthology.org/2026.conll-main.39/) | [Caroline Hyland] |  |
+| 9‑Oct | [Paraphrase Types Elicit Prompt Engineering Capabilities](https://arxiv.org/abs/2406.19898) | [Harshita](https://rsanayei.github.io/) |  |
+| 16‑Oct | [Characterizing the Expressivity of Local Attention in Transformers](https://aclanthology.org/2026.acl-long.1739/) | [Stone] |  |
+| 23‑Oct | [Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbalization](https://aclanthology.org/2026.acl-long.2217/) | [Jinho] |  |
+| 6‑Nov | [Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs](https://aclanthology.org/2026.acl-long.736/) | [Yeaeun Kwon] |  |
+| 13‑Nov | [Decoupling the Effect of Chain-of-Thought Reasoning: A Human Label Variation Perspective](https://aclanthology.org/2026.findings-acl.1103/) | [Aunabil] |  |
+| 20‑Nov | [Revisiting Non-Verbatim Memorization in Large Language Models: The Role of Entity Surface Forms](https://arxiv.org/pdf/2604.21882) | [Fahmida Alam] |  |
+| 4‑Dec | [On the Reasoning Capacity of AI Models and How to Quantify It](https://arxiv.org/pdf/2501.13833?) | [Jiacheng Zhang] |  |
