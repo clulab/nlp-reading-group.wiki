@@ -11,7 +11,7 @@
 | 18‑Sep | [Dynamic Early Exit in Reasoning Models](https://openreview.net/forum?id=NpU7ZXafRi) | Hojae Lee | |
 | 25‑Sep | [Context-level Language Modeling by Learning Predictive Context Embeddings](https://arxiv.org/pdf/2510.20280) | WIlson |
 | 2‑Oct | [Discovering Lexical Gaps Using Embeddings from Multilingual LLMs](https://aclanthology.org/2026.conll-main.39/) | Caroline Hyland |  |
-| 9‑Oct | [Paraphrase Types Elicit Prompt Engineering Capabilities](https://arxiv.org/abs/2406.19898) | Harshita(https://rsanayei.github.io/) |  |
+| 9‑Oct | [Paraphrase Types Elicit Prompt Engineering Capabilities](https://arxiv.org/abs/2406.19898) | Harshita |  |
 | 16‑Oct | [Characterizing the Expressivity of Local Attention in Transformers](https://aclanthology.org/2026.acl-long.1739/) | Stone |  |
 | 23‑Oct | [Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbalization](https://aclanthology.org/2026.acl-long.2217/) | Jinho |  |
 | 6‑Nov | [Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs](https://aclanthology.org/2026.acl-long.736/) | Yeaeun Kwon |  |
