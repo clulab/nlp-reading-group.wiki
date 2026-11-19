@@ -16,5 +16,5 @@
 | 23‑Oct | [Is Chain-of-Thought Really Not Explainability? Chain-of-Thought Can Be Faithful without Hint Verbalization](https://aclanthology.org/2026.acl-long.2217/) | Jinho |  |
 | 6‑Nov | [Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs](https://aclanthology.org/2026.acl-long.736/) | Yeaeun Kwon |  |
 | 13‑Nov | [Decoupling the Effect of Chain-of-Thought Reasoning: A Human Label Variation Perspective](https://aclanthology.org/2026.findings-acl.1103/) | Aunabil |  |
-| 20‑Nov | [Revisiting Non-Verbatim Memorization in Large Language Models: The Role of Entity Surface Forms](https://arxiv.org/pdf/2604.21882) | Fahmida Alam |  |
+| 20‑Nov | [Revisiting Non-Verbatim Memorization in Large Language Models: The Role of Entity Surface Forms](https://aclanthology.org/2026.acl-long.2178/) | Fahmida Alam |  |
 | 4‑Dec | [On the Reasoning Capacity of AI Models and How to Quantify It](https://arxiv.org/pdf/2501.13833?) | Jiacheng Zhang |  |
